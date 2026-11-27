@@ -1,0 +1,139 @@
+{
+  "open": {
+    "filled_regions": 8,
+    "area_restored_um2": 50139.891456,
+    "by_die": {
+      "1": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12234.972864
+      },
+      "2": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12834.972864
+      },
+      "3": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12234.972864
+      },
+      "4": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12834.972864
+      }
+    }
+  },
+  "closed": {
+    "filled_regions": 8,
+    "area_restored_um2": 50139.891456,
+    "by_die": {
+      "1": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12234.972864
+      },
+      "2": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12834.972864
+      },
+      "3": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12234.972864
+      },
+      "4": {
+        "optical_regions_filled": 2,
+        "bounds_width_height_um": [
+          [
+            30.0,
+            56.0
+          ],
+          [
+            130.212,
+            89.872
+          ]
+        ],
+        "area_restored_um2": 12834.972864
+      }
+    }
+  },
+  "status": "passed",
+  "other_layers_unchanged": true,
+  "source_polarity": "8/0 material restored over both optical openings; no wafer transform changed",
+  "selected_variant": "OPEN",
+  "source_notebook": "Gen3_device_die_90_FINAL.ipynb",
+  "toggle": "layer8_optical_openings_enabled = False",
+  "via_count_per_unit": 124,
+  "selected_gds": "Gen3_device_die_90_FINAL.gds",
+  "gds_sha256": {
+    "device_source_alignment_open.gds": "8c4080e2389c640d4d1ab0c228dd5a5aebe1245c34a024dd0152e10022d80c5a",
+    "Gen3_device_die_90_FINAL.gds": "8c4080e2389c640d4d1ab0c228dd5a5aebe1245c34a024dd0152e10022d80c5a",
+    "device_source_alignment_closed.gds": "d4c96d68ea5d64149b3e1193c163ee2503791ccfd9de52a76813f49baaea081f"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "TRAP.gds": {
+    "path": "/Users/yiyangzhi/Desktop/TRAP.gds",
+    "layer": [
+      8,
+      0
+    ],
+    "cell": "TRAP",
+    "cell_count": 1,
+    "references": 0,
+    "sha256": "ff06ff5ec2dc49487d16431b3d48a4e33e683e8855015159c8341f8d33263aca",
+    "bytes": 1406878
+  },
+  "GAP.gds": {
+    "path": "/Users/yiyangzhi/Desktop/GAP.gds",
+    "layer": [
+      9,
+      0
+    ],
+    "cell": "GAP",
+    "cell_count": 1,
+    "references": 0,
+    "sha256": "adc030e32b28526ea74b9acda363aee228e54c74d8cff1f1b40c99eb84f7209c",
+    "bytes": 713630
+  },
+  "GND.gds": {
+    "path": "/Users/yiyangzhi/Desktop/GND.gds",
+    "layer": [
+      10,
+      0
+    ],
+    "cell": "GND",
+    "cell_count": 1,
+    "references": 0,
+    "sha256": "bdd64d8cdfb272ae25aede70960336edc110fb5f8aafefbeacfc4c230446bf29",
+    "bytes": 37790
+  },
+  "VIAS.gds": {
+    "path": "/Users/yiyangzhi/Desktop/VIAS.gds",
+    "layer": [
+      11,
+      0
+    ],
+    "cell": "VIAS",
+    "cell_count": 1,
+    "references": 0,
+    "sha256": "f5cab067a9307082920dd250ca73745cc884d9a541d65dada52f36a90fda1356",
+    "bytes": 4891166
+  },
+  "CLEAR.gds": {
+    "path": "/Users/yiyangzhi/Desktop/CLEAR.gds",
+    "layer": [
+      12,
+      0
+    ],
+    "cell": "CLEAR",
+    "cell_count": 1,
+    "references": 0,
+    "sha256": "fa362020329417aa066cbbd904b0b03c3c2e4e5b7e91b1deaad1b0fba3b142d0",
+    "bytes": 45184
+  }
+}

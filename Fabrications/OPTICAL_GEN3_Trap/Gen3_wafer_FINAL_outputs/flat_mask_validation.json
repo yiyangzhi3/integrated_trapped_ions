@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "layer11_chip_borders_verified": true,
+  "layer9_positive_and_continuous": true,
+  "layer9_alignment_open": [
+    [
+      -3,
+      -1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "other_alignment_choices_unchanged": true,
+  "other_exposure_geometry_unchanged": true,
+  "all_4092_vias_retained": true,
+  "all_five_exports_single_layer_single_flat_named_cell": true,
+  "all_flattened_geometry_matches_combined_wafer": true,
+  "files": {
+    "TRAP": {
+      "layer": [
+        8,
+        0
+      ],
+      "cell_count": 1,
+      "cell_name": "TRAP",
+      "references": 0,
+      "sha256": "ff06ff5ec2dc49487d16431b3d48a4e33e683e8855015159c8341f8d33263aca",
+      "bytes": 1406878
+    },
+    "GAP": {
+      "layer": [
+        9,
+        0
+      ],
+      "cell_count": 1,
+      "cell_name": "GAP",
+      "references": 0,
+      "sha256": "adc030e32b28526ea74b9acda363aee228e54c74d8cff1f1b40c99eb84f7209c",
+      "bytes": 713630
+    },
+    "GND": {
+      "layer": [
+        10,
+        0
+      ],
+      "cell_count": 1,
+      "cell_name": "GND",
+      "references": 0,
+      "sha256": "bdd64d8cdfb272ae25aede70960336edc110fb5f8aafefbeacfc4c230446bf29",
+      "bytes": 37790
+    },
+    "VIAS": {
+      "layer": [
+        11,
+        0
+      ],
+      "cell_count": 1,
+      "cell_name": "VIAS",
+      "references": 0,
+      "sha256": "f5cab067a9307082920dd250ca73745cc884d9a541d65dada52f36a90fda1356",
+      "bytes": 4891166
+    },
+    "CLEAR": {
+      "layer": [
+        12,
+        0
+      ],
+      "cell_count": 1,
+      "cell_name": "CLEAR",
+      "references": 0,
+      "sha256": "fa362020329417aa066cbbd904b0b03c3c2e4e5b7e91b1deaad1b0fba3b142d0",
+      "bytes": 45184
+    }
+  },
+  "published_files_match_validated_geometry": true
+}

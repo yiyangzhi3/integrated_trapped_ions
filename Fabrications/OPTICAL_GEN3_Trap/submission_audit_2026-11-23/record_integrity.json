@@ -1,0 +1,34 @@
+{
+  "8": {
+    "cells": 11,
+    "references": 42,
+    "polygon_records": 4293,
+    "path_records": 0,
+    "max_polygon_vertices_including_close": 665,
+    "zero_area_polygons": 0
+  },
+  "10": {
+    "cells": 11,
+    "references": 42,
+    "polygon_records": 48,
+    "path_records": 0,
+    "max_polygon_vertices_including_close": 13,
+    "zero_area_polygons": 0
+  },
+  "11": {
+    "cells": 11,
+    "references": 42,
+    "polygon_records": 165,
+    "path_records": 0,
+    "max_polygon_vertices_including_close": 145,
+    "zero_area_polygons": 0
+  },
+  "12": {
+    "cells": 11,
+    "references": 42,
+    "polygon_records": 92,
+    "path_records": 0,
+    "max_polygon_vertices_including_close": 267,
+    "zero_area_polygons": 0
+  }
+}

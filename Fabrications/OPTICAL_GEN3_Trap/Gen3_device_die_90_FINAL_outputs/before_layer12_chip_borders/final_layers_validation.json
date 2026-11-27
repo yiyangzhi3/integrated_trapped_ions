@@ -1,0 +1,80 @@
+{
+  "open": {
+    "input_slots_added": 4,
+    "added_area_um2": 1574400.0,
+    "total12_polygons_including_alignment": 40,
+    "other_layers_unchanged": true
+  },
+  "closed": {
+    "input_slots_added": 4,
+    "added_area_um2": 1574400.0,
+    "total12_polygons_including_alignment": 12,
+    "other_layers_unchanged": true
+  },
+  "status": "passed",
+  "change": "12/0 input slots copied exactly from 11/0 on all four dies",
+  "input_slots_by_die": {
+    "1": {
+      "width_um": 120.0,
+      "length_um": 3310.0,
+      "bounds_um": [
+        -7876.0,
+        -955.0,
+        -7756.0,
+        2355.0
+      ]
+    },
+    "2": {
+      "width_um": 120.0,
+      "length_um": 3310.0,
+      "bounds_um": [
+        -7876.0,
+        -6902.49,
+        -7756.0,
+        -3592.4900000000002
+      ]
+    },
+    "3": {
+      "width_um": 120.0,
+      "length_um": 3250.0,
+      "bounds_um": [
+        4200.0,
+        -800.0,
+        4320.0,
+        2450.0
+      ]
+    },
+    "4": {
+      "width_um": 120.0,
+      "length_um": 3250.0,
+      "bounds_um": [
+        4200.0,
+        -6747.49,
+        4320.0,
+        -3497.4900000000002
+      ]
+    }
+  },
+  "input_extension_um": 20,
+  "other_layers_unchanged": true,
+  "via_centers_unchanged": 124,
+  "layer10_optical_outline_enabled": false,
+  "layer8_optical_openings": false,
+  "layer8_input_openings": false,
+  "layer12_kind": "eight optical openings and four input slots from11 plus alignment; no VIA/gap-strip/monitor openings",
+  "previously_audited_wafer_files_updated": false,
+  "selected_gds": "Gen3_device_die_90_FINAL.gds",
+  "gds_sha256": {
+    "device_source_alignment_open_before_58026f2b164a.gds": "58026f2b164af1fc85395c4f1cd7c37a8b46a86fea07dc2f04405537cb6d8e27",
+    "device_source_alignment_open.gds": "01fd27264d646ce9e7848b00656bec6df29318c2be1137467a09b13f621788c5",
+    "Gen3_device_die_90_FINAL.gds": "01fd27264d646ce9e7848b00656bec6df29318c2be1137467a09b13f621788c5",
+    "Gen3_device_die_90_FINAL_before_7d04718ba7da.gds": "7d04718ba7da563722755043ceb520d454b93e39c57983f92211ca1467b7fbdd",
+    "device_source_alignment_closed.gds": "4733546f744d6e054493d1e3a4e5a6ae84dd5d7bd23372ca7376dba3db20cbf5",
+    "device_source_alignment_closed_before_d4c96d68ea5d.gds": "d4c96d68ea5d64149b3e1193c163ee2503791ccfd9de52a76813f49baaea081f",
+    "device_source_alignment_closed_before_3a8fe3520b11.gds": "3a8fe3520b117397003519e5b1d2f59076d6bde638f9240476a8f8e0d0fefb4a",
+    "device_source_alignment_open_before_7d04718ba7da.gds": "7d04718ba7da563722755043ceb520d454b93e39c57983f92211ca1467b7fbdd",
+    "device_source_alignment_open_before_8c4080e2389c.gds": "8c4080e2389c640d4d1ab0c228dd5a5aebe1245c34a024dd0152e10022d80c5a",
+    "Gen3_device_die_90_FINAL_before_58026f2b164a.gds": "58026f2b164af1fc85395c4f1cd7c37a8b46a86fea07dc2f04405537cb6d8e27",
+    "device_source_alignment_closed_before_b684898da06a.gds": "b684898da06ad5381a11fc5f3fae0cd2d4cc62bb74a15774100a20ec59e3a9f7"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "audit_date_local": "2026-11-23",
+  "status": "geometry_consistent_fabrication_rules_not_fully_specified",
+  "checks": {
+    "Gen3_notebook_rebuild_matches_drop_in_metal_exactly": true,
+    "raw_metal_22_isolated_electrodes_plus_one_ground_and_gap_at_least_5um": true,
+    "fixed_DC_dimensions_and_bottom_pad_geometry": {
+      "central_dc_um": [
+        5082.87,
+        94
+      ],
+      "segmented_dc_um": [
+        [
+          112,
+          134
+        ],
+        [
+          212,
+          134
+        ]
+      ],
+      "DC_pad_um": [
+        400,
+        250
+      ],
+      "bottom_pad_bank_left_offset_um": 6852,
+      "physical_bottom_and_right_clearance_um": 508,
+      "actual_GND_web_um": 503,
+      "actual_row_and_route_ground_web_um": 56
+    },
+    "fresh_device_and_wafer_unit_rebuilds_match_every_exported_layer": true,
+    "main_device_GDS_matches_current_source_OPEN_export": true,
+    "fresh_Wafer_MAP_rebuild_matches_submission_GDS_and_CSV_files": true,
+    "CW90_then_left_right_mirror_no_scale_no_extra_rotation": true,
+    "only_8_and_10_inverted_11_and_12_preserve_positive_polarity": true,
+    "chip_borders_present_on8_absent_on10": true,
+    "all_33_centered_nominal_units_fit_152p4mm_wafer": {
+      "unit_size_um": [
+        11994.9,
+        24252.2
+      ],
+      "columns": 11,
+      "rows": 3,
+      "center_um": [
+        0,
+        0
+      ],
+      "minimum_radial_corner_clearance_um": 862.8982659108442,
+      "flat_direction": "-Y",
+      "flat_length_um": 57500
+    },
+    "all_four_single_layer_exposures_match_combined_mask_exactly_and_have_no_guides": true,
+    "alignment_OPEN_locations_verified_from_final_polygons": {
+      "8": [
+        [
+          -5,
+          -1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "10": [
+        [
+          -4,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "11": [
+        [
+          -5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "12": [
+        [
+          -4,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    "no_exposure_fill_outside_unit_footprints": true,
+    "12_gap_strips_100um_inside_original10_no_local_exception": true,
+    "five_edge_optical_bands_are_openings_on_source10_and_apertures_on_wafer10": true,
+    "optical8_outset3_and11_outset1_follow_same_union_with2um_enclosure": true,
+    "1000um_etch_monitor_square_exact_on_3_and11": true,
+    "all_4092_150um_vias_isolated_intact_and_on_both_original_ground_planes": {
+      "per_die": 31,
+      "per_unit": 124,
+      "wafer": 4092,
+      "diameter_um": 150,
+      "minimum_square_metric_source8_GND_enclosure_um": 57.022,
+      "minimum_square_metric_source10_GND_enclosure_um": 174.959
+    },
+    "aperture_widths_at_least5um_on_8_10_11_12_OPEN_and_CLOSED": {
+      "open": {
+        "8": {
+          "width_below5um": 0,
+          "space_below5um": 8
+        },
+        "10": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        },
+        "11": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        },
+        "12": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        }
+      },
+      "closed": {
+        "8": {
+          "width_below5um": 0,
+          "space_below5um": 8
+        },
+        "10": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        },
+        "11": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        },
+        "12": {
+          "width_below5um": 0,
+          "space_below5um": 0
+        }
+      }
+    },
+    "132_unique_chip_IDs_and264_credit_lines_only_on8_with_original_orientation": {
+      "text_height_um": 180,
+      "credit_lines": [
+        "Gen. 3: DUNES",
+        "Yiyang Zhi"
+      ]
+    },
+    "wafer_and_bottom_flat_are_visual_only_closed_10um_path_on9000": true,
+    "all_recorded_file_hashes_current_and_no_inputs_changed_during_audit": true,
+    "GDS_record_integrity": {
+      "8": {
+        "cells": 11,
+        "references": 42,
+        "polygon_records": 4293,
+        "path_records": 0,
+        "max_polygon_vertices_including_close": 665,
+        "zero_area_polygons": 0
+      },
+      "10": {
+        "cells": 11,
+        "references": 42,
+        "polygon_records": 48,
+        "path_records": 0,
+        "max_polygon_vertices_including_close": 13,
+        "zero_area_polygons": 0
+      },
+      "11": {
+        "cells": 11,
+        "references": 42,
+        "polygon_records": 165,
+        "path_records": 0,
+        "max_polygon_vertices_including_close": 145,
+        "zero_area_polygons": 0
+      },
+      "12": {
+        "cells": 11,
+        "references": 42,
+        "polygon_records": 92,
+        "path_records": 0,
+        "max_polygon_vertices_including_close": 267,
+        "zero_area_polygons": 0
+      }
+    },
+    "full_wafer_feature_screen": {
+      "8": {
+        "finite_width_below5um": 0,
+        "finite_spacing_below5um": 264,
+        "finite_spacing_below2um": 0,
+        "font_point_contact_width_markers": 224,
+        "font_point_contact_spacing_markers": 224
+      },
+      "10": {
+        "finite_width_below5um": 0,
+        "finite_spacing_below5um": 0,
+        "finite_spacing_below2um": 0,
+        "font_point_contact_width_markers": 0,
+        "font_point_contact_spacing_markers": 0
+      },
+      "11": {
+        "finite_width_below5um": 0,
+        "finite_spacing_below5um": 0,
+        "finite_spacing_below2um": 0,
+        "font_point_contact_width_markers": 0,
+        "font_point_contact_spacing_markers": 0
+      },
+      "12": {
+        "finite_width_below5um": 0,
+        "finite_spacing_below5um": 0,
+        "finite_spacing_below2um": 0,
+        "font_point_contact_width_markers": 0,
+        "font_point_contact_spacing_markers": 0
+      }
+    },
+    "mask_geometry_modified_during_audit": false
+  },
+  "findings": [
+    {
+      "severity": "requires_mask_shop_confirmation",
+      "topic": "8/0 minimum space near individual optical openings",
+      "minimum_space_um": 2.0,
+      "other_space_um": 2.128,
+      "sites_per_unit": 8,
+      "sites_full_wafer": 264,
+      "explanation": "Existing 3 um optical-opening outset leaves 2.0 and 2.128 um material webs to the adjacent 5 um electrode-gap apertures. Four chip dies each have two sites. This is distinct from the 5 um electrical isolation gap. Geometry was not changed."
+    },
+    {
+      "severity": "approved_geometry_note",
+      "topic": "Nominal footprint versus outer 3/0 border",
+      "overhang_um_per_X_side": 0.04,
+      "explanation": "User retained nominal 11994.9 um width instead of 11994.98 um physical border width. Only non-exposure layer 3/0 has the approved 40 nm overhang; the four exposure layers fit exactly."
+    },
+    {
+      "severity": "cosmetic_DRC_note",
+      "topic": "Point-touch corners in polygon text",
+      "zero_distance_width_markers": 224,
+      "zero_distance_spacing_markers": 224,
+      "explanation": "The full-wafer screen flags shared-endpoint corners in the polygon font on layer 8/0. All such zero-distance markers are confined to text, not device electrodes, VIAs or mask openings. No finite-width aperture below 5 um was found; these are font topology markers, not submicron electrode features. A strict shop DRC may require waiving or cleaning text point contacts. No font or design geometry was changed."
+    },
+    {
+      "severity": "process_limit_note",
+      "topic": "Wafer-edge clearance",
+      "nominal_array_corner_radial_clearance_um": 862.8982659108442,
+      "explanation": "All 33 nominal footprints fit the drawn 152.4 mm wafer. The closest outer footprint corners have 0.863 mm radial clearance. No wafer-processing edge-exclusion specification was supplied."
+    }
+  ],
+  "limitations": [
+    "No mask-shop rule deck, chrome tone or viewing-side requirement supplied yet.",
+    "The audit checks the four selected exposure layers, not a foundry-certified process DRC.",
+    "A strict zero-distance text DRC rule and wafer edge-exclusion rule were not supplied."
+  ],
+  "exposure_files": {
+    "wafer_mask_8_0.gds": {
+      "sha256": "67bc0dea9e06287cddd616a7c6a826015a2b36686489c133c9ddd9af3c0b8fd6",
+      "bytes": 713636
+    },
+    "wafer_mask_10_0.gds": {
+      "sha256": "34f4fe4a1ceeb02e03f744b8fc6b4db81022cf4642c6eca55f5448ab32dc352e",
+      "bytes": 7308
+    },
+    "wafer_mask_11_0.gds": {
+      "sha256": "c9eece1f95ce6c797a66c0e6e3e88cad0c21beb893015a5c7a80cd1c380dc3f0",
+      "bytes": 153292
+    },
+    "wafer_mask_12_0.gds": {
+      "sha256": "9dbca9687ab7fd12fc225e26f7d66cc7f7ad65a1e82ba972cb861e0c48b523c1",
+      "bytes": 29516
+    }
+  }
+}

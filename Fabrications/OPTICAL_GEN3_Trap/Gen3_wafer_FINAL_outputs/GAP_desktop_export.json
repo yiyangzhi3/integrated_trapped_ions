@@ -1,0 +1,24 @@
+{
+  "path": "/Users/yiyangzhi/Desktop/GAP.gds",
+  "layer": [
+    9,
+    0
+  ],
+  "cell": "GAP",
+  "cell_count": 1,
+  "references": 0,
+  "sha256": "adc030e32b28526ea74b9acda363aee228e54c74d8cff1f1b40c99eb84f7209c",
+  "bytes": 713630,
+  "inverted": false,
+  "cross_exclusion_enabled": false,
+  "alignment_open_units": [
+    [
+      -3,
+      -1
+    ],
+    [
+      3,
+      1
+    ]
+  ]
+}

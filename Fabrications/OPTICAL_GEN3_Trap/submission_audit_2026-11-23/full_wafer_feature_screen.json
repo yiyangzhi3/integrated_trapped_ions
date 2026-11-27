@@ -1,0 +1,30 @@
+{
+  "8": {
+    "finite_width_below5um": 0,
+    "finite_spacing_below5um": 264,
+    "finite_spacing_below2um": 0,
+    "font_point_contact_width_markers": 224,
+    "font_point_contact_spacing_markers": 224
+  },
+  "10": {
+    "finite_width_below5um": 0,
+    "finite_spacing_below5um": 0,
+    "finite_spacing_below2um": 0,
+    "font_point_contact_width_markers": 0,
+    "font_point_contact_spacing_markers": 0
+  },
+  "11": {
+    "finite_width_below5um": 0,
+    "finite_spacing_below5um": 0,
+    "finite_spacing_below2um": 0,
+    "font_point_contact_width_markers": 0,
+    "font_point_contact_spacing_markers": 0
+  },
+  "12": {
+    "finite_width_below5um": 0,
+    "finite_spacing_below5um": 0,
+    "finite_spacing_below2um": 0,
+    "font_point_contact_width_markers": 0,
+    "font_point_contact_spacing_markers": 0
+  }
+}

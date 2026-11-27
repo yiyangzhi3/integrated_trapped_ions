@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "layer9_cross_exclusion_enabled": false,
+  "layer9_gap_connections_verified_all_four_dies": true,
+  "layer9_gap_connections_verified_33_units": true,
+  "layer9_no_layer10_clearance": true,
+  "layer9_polarity_preserved": true,
+  "other_layers_unchanged": true,
+  "alignment_placements_and_text_unchanged": true,
+  "source_added_area_um2": 8000.0,
+  "wafer_added_area_um2": 264000.0,
+  "single_layer_gap_export_verified": true,
+  "published_files_match_validated_geometry": true,
+  "source_notebook_sha256": "a27e44646cdd85b60f35683501beb1e64c735d63ba474f7490b013263f336e4e"
+}

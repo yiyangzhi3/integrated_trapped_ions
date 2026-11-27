@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "layer": [
+    9,
+    0
+  ],
+  "layer10_clearance_required": false,
+  "central_dc_rf_only_exclusion": true,
+  "all_other_gap_types_retained": true,
+  "all_existing_layers_unchanged": true,
+  "no_overlap_current_layer8": true,
+  "no_layer10_clipping_verified": true,
+  "alignment_variants_same_layer9": true,
+  "per_die": [
+    {
+      "die": 1,
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_central_rf_gap_um2": 2000.0,
+      "retained_segmented_rf_gap_between_crosses_um2": 2000.0,
+      "layer9_area_um2": 1174451.2
+    },
+    {
+      "die": 2,
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_central_rf_gap_um2": 2000.0,
+      "retained_segmented_rf_gap_between_crosses_um2": 2000.0,
+      "layer9_area_um2": 1174451.2
+    },
+    {
+      "die": 3,
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_central_rf_gap_um2": 2000.0,
+      "retained_segmented_rf_gap_between_crosses_um2": 2000.0,
+      "layer9_area_um2": 1174451.2
+    },
+    {
+      "die": 4,
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_central_rf_gap_um2": 2000.0,
+      "retained_segmented_rf_gap_between_crosses_um2": 2000.0,
+      "layer9_area_um2": 1174451.2
+    }
+  ],
+  "source_area_um2": 4697804.8,
+  "production_matches_validated_preview": true,
+  "source_notebook_sha256": "d6035cd775d8ed44952c3549deea00ffbad92566cdfe1ff6b3e168aa4c7520bb",
+  "gds_sha256": {
+    "Gen3_device_die_90_FINAL.gds": "84290447f1beaf5d05d3e23c2fb4628f9144f08af562f0fc7229281396f4ca56",
+    "device_source_alignment_open.gds": "84290447f1beaf5d05d3e23c2fb4628f9144f08af562f0fc7229281396f4ca56",
+    "device_source_alignment_closed.gds": "8716bc082983cf3fd3fe4b0f44585a9b365b6babd1b9b144403d78da9be6f3a7"
+  }
+}

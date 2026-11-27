@@ -1,0 +1,59 @@
+{
+  "layer": [
+    12,
+    0
+  ],
+  "polarity": "positive gaps; no wafer inversion",
+  "source": "saved chip frame minus raw Gen3 7/0 metal",
+  "electrode_gap_um": 5.0,
+  "exclusion": "only DC/RF interfaces between the small optical cross X centers; other gaps retained",
+  "layer10_margin_um": 100.0,
+  "margin_reference": "original source 10/0 filled ground plane before wafer polarity inversion",
+  "source_exclusions_by_die_um": {
+    "1": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_dc_rf_area_um2": 4000.0,
+      "other_gaps_retained_between_crosses_um2": 40710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "2": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_dc_rf_area_um2": 4000.0,
+      "other_gaps_retained_between_crosses_um2": 40710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "3": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_dc_rf_area_um2": 4000.0,
+      "other_gaps_retained_between_crosses_um2": 40710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "4": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_dc_rf_area_um2": 4000.0,
+      "other_gaps_retained_between_crosses_um2": 40710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    }
+  },
+  "source_area_um2": 3712302.32,
+  "status": "passed",
+  "source_chip_count": 4,
+  "wafer_unit_count": 33,
+  "wafer_chip_count": 132,
+  "all_other_layers_unchanged": true,
+  "dedicated_wafer_gds": "wafer_mask_12_0.gds",
+  "wafer_area_um2": 122505976.55999999,
+  "other_gaps_retained_between_crosses_um2": 162840.0
+}

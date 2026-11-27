@@ -1,0 +1,34 @@
+{
+  "open": {
+    "optical_openings_on12": 8,
+    "12_polygons_including_alignment": 36,
+    "circular_vias_on12": 0,
+    "input_strips_or_monitor_square_on12": 0,
+    "input_slots_removed_from8": 4,
+    "8_area_restored_um2": 7216000.0
+  },
+  "closed": {
+    "optical_openings_on12": 8,
+    "12_polygons_including_alignment": 8,
+    "circular_vias_on12": 0,
+    "input_strips_or_monitor_square_on12": 0,
+    "input_slots_removed_from8": 4,
+    "8_area_restored_um2": 7216000.0
+  },
+  "status": "passed",
+  "scope": "Gen3_device_die_90_FINAL only",
+  "layer12_kind": "optical openings only",
+  "layer8_optical_openings": false,
+  "layer8_input_openings": false,
+  "other_layers_unchanged": true,
+  "via_centers_unchanged": 124,
+  "previously_audited_wafer_files_updated": false,
+  "selected_gds": "Gen3_device_die_90_FINAL.gds",
+  "gds_sha256": {
+    "device_source_alignment_open.gds": "58026f2b164af1fc85395c4f1cd7c37a8b46a86fea07dc2f04405537cb6d8e27",
+    "Gen3_device_die_90_FINAL.gds": "58026f2b164af1fc85395c4f1cd7c37a8b46a86fea07dc2f04405537cb6d8e27",
+    "device_source_alignment_closed.gds": "b684898da06ad5381a11fc5f3fae0cd2d4cc62bb74a15774100a20ec59e3a9f7",
+    "device_source_alignment_closed_before_d4c96d68ea5d.gds": "d4c96d68ea5d64149b3e1193c163ee2503791ccfd9de52a76813f49baaea081f",
+    "device_source_alignment_open_before_8c4080e2389c.gds": "8c4080e2389c640d4d1ab0c228dd5a5aebe1245c34a024dd0152e10022d80c5a"
+  }
+}

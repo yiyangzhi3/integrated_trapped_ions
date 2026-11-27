@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "columns": 11,
+  "rows": 3,
+  "shared_units": 33,
+  "nominal_unit_um": [
+    11994.9,
+    24252.2
+  ],
+  "center_unit_origin_um": [
+    0,
+    0
+  ],
+  "wafer_diameter_um": 152400,
+  "flat_direction": "-Y",
+  "transformation": [
+    "90 degrees clockwise",
+    "left-right mirror",
+    "center at origin"
+  ],
+  "inverted_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "inversion_boundary": {
+    "8/0": "full nominal unit rectangle",
+    "10/0": "four die interiors; chip borders and streets excluded"
+  },
+  "scaling": false,
+  "clipping": false,
+  "layer3_x_overhang_um_per_side": 0.04,
+  "via_openings_per_unit": 124,
+  "wafer_via_openings": 4092,
+  "fully_on_wafer": 33,
+  "original_device_source_unchanged": true,
+  "layers": [
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      300,
+      0
+    ],
+    [
+      400,
+      0
+    ],
+    [
+      500,
+      0
+    ]
+  ],
+  "unit_gds_sha256": "255e5c28fd50180f45bc4da9380303715ed089ad153790d272bc4ba23afc32cf",
+  "wafer_mask_sha256": "368a956bf5d28224c1c41de315dc1c3af8363a96b644b6082853022e310f65b5",
+  "wafer_map_sha256": "6454b17f6aab8e87aec6ba3e503e63171db4c7256df50b4227050b263043180c",
+  "wafer_additional_unit_rotation_deg": 0.0,
+  "layer11_polarity": "preserved from source; not inverted",
+  "corrected_transform_order_verified": true,
+  "original_device_notebook_source_cells_unchanged": true,
+  "source_layer11_polarity_verified": true,
+  "wafer_via_geometry_verified": 4092,
+  "chip_borders_included": {
+    "8/0": true,
+    "10/0": false
+  },
+  "layer10_chip_borders_removed_verified": true,
+  "all_other_unit_layers_unchanged": true,
+  "layer10_outline_band": {
+    "source_layer": [
+      11,
+      0
+    ],
+    "scope": "global-beam optical openings only",
+    "opening_count": 4,
+    "half_width_um": 2.5,
+    "total_width_um": 5.0,
+    "source_bounds_um": [
+      [
+        -764.0,
+        -5971.49,
+        -738.0,
+        -5919.49
+      ],
+      [
+        11312.0,
+        -5971.49,
+        11338.0,
+        -5919.49
+      ],
+      [
+        -764.0,
+        -24.0,
+        -738.0,
+        28.0
+      ],
+      [
+        11312.0,
+        -24.0,
+        11338.0,
+        28.0
+      ]
+    ],
+    "band_area_um2": 3120.0
+  },
+  "layer10_optical_outline_band_verified": true,
+  "layer10_only_outline_band_added": true
+}

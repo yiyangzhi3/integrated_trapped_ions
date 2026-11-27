@@ -1,0 +1,709 @@
+{
+  "status": "passed",
+  "columns": 11,
+  "rows": 3,
+  "shared_units": 33,
+  "nominal_unit_um": [
+    11994.9,
+    24252.199999999997
+  ],
+  "center_unit_origin_um": [
+    0.0,
+    0.0
+  ],
+  "wafer_diameter_um": 152400.0,
+  "flat_direction": "-Y",
+  "transformation": [
+    "90 degrees clockwise",
+    "left-right mirror",
+    "center at origin"
+  ],
+  "inverted_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "inversion_boundary": {
+    "8/0": "full nominal unit rectangle",
+    "10/0": "four die interiors; chip borders and streets excluded"
+  },
+  "chip_borders_included": {
+    "8/0": true,
+    "10/0": false
+  },
+  "layer11_polarity": "preserved from source; not inverted",
+  "metal_geometry": {
+    "electrode_gap_um": 5.0,
+    "registration_reference_gap_um": 8.0,
+    "central_dc_bounds_source_um": [
+      0.0,
+      0.0,
+      5082.87,
+      94.0
+    ],
+    "central_dc_width_um": 94.0,
+    "central_dc_length_um": 5082.87,
+    "segmented_dc_widths_um": [
+      112.0,
+      212.0
+    ],
+    "segmented_dc_height_um": 134.0,
+    "rf_rail_widths_um": {
+      "upper": 94.0,
+      "lower": 113.0,
+      "return": 234.0
+    },
+    "export_offset_um": [
+      4675.13,
+      2176.628
+    ],
+    "chip_bounds_export_um": [
+      0.0,
+      -412.9200000000001,
+      11000.0,
+      5434.57
+    ],
+    "bonding_pad_positions_fixed": true,
+    "actual_pad_border_ground_web_um": 503.0,
+    "actual_pad_row_ground_web_um": 56.0,
+    "actual_route_ground_web_um": 56.0,
+    "optical_registration_note": "Central DC and optical outlines fixed; original 5.128/5 um margins retained.",
+    "gds_sha256": "04581215a6467ce57aafad3fb38586b4edc74161e23f711049925a36fca521ad"
+  },
+  "wafer_additional_unit_rotation_deg": 0.0,
+  "layer10_outline_band": {
+    "source_layer": [
+      11,
+      0
+    ],
+    "scope": "five marked edges of global and individual optical openings, both rows",
+    "half_width_um": 2.5,
+    "total_width_um": 5.0,
+    "source_polarity": "opening",
+    "global_edge_lengths_um": [
+      [
+        10.0,
+        12.0,
+        52.0,
+        12.0,
+        10.0
+      ],
+      [
+        10.0,
+        12.0,
+        52.0,
+        12.0,
+        10.0
+      ],
+      [
+        10.0,
+        12.0,
+        52.0,
+        12.0,
+        10.0
+      ],
+      [
+        10.0,
+        12.0,
+        52.0,
+        12.0,
+        10.0
+      ]
+    ],
+    "individual_edge_lengths_um": {
+      "1": [
+        10.0,
+        42.5,
+        126.212,
+        42.5,
+        10.0
+      ],
+      "2": [
+        10.0,
+        72.5,
+        126.212,
+        72.5,
+        10.0
+      ],
+      "3": [
+        10.0,
+        42.5,
+        126.212,
+        42.5,
+        10.0
+      ],
+      "4": [
+        10.0,
+        72.5,
+        126.212,
+        72.5,
+        10.0
+      ]
+    }
+  },
+  "via_openings_per_unit": 124,
+  "wafer_via_openings": 4092,
+  "fully_on_wafer": 33,
+  "alignment_scope": "independent layer settings for each whole four-chip unit",
+  "alignment_counts": {
+    "8/0": {
+      "OPEN": 2,
+      "CLOSED": 31
+    },
+    "10/0": {
+      "OPEN": 2,
+      "CLOSED": 31
+    },
+    "11/0": {
+      "OPEN": 2,
+      "CLOSED": 31
+    }
+  },
+  "alignment_open_units": {
+    "8/0": [
+      [
+        -5,
+        -1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "10/0": [
+      [
+        -4,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "11/0": [
+      [
+        -5,
+        0
+      ],
+      [
+        5,
+        0
+      ]
+    ]
+  },
+  "alignment_choices": [
+    {
+      "column": -5,
+      "row": -1,
+      "x_mm": -59.9745,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "OPEN",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -4,
+      "row": -1,
+      "x_mm": -47.9796,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -3,
+      "row": -1,
+      "x_mm": -35.9847,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -2,
+      "row": -1,
+      "x_mm": -23.9898,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -1,
+      "row": -1,
+      "x_mm": -11.9949,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 0,
+      "row": -1,
+      "x_mm": 0.0,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 1,
+      "row": -1,
+      "x_mm": 11.9949,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 2,
+      "row": -1,
+      "x_mm": 23.9898,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 3,
+      "row": -1,
+      "x_mm": 35.9847,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 4,
+      "row": -1,
+      "x_mm": 47.9796,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 5,
+      "row": -1,
+      "x_mm": 59.9745,
+      "y_mm": -24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -5,
+      "row": 0,
+      "x_mm": -59.9745,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "OPEN"
+    },
+    {
+      "column": -4,
+      "row": 0,
+      "x_mm": -47.9796,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "OPEN",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -3,
+      "row": 0,
+      "x_mm": -35.9847,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -2,
+      "row": 0,
+      "x_mm": -23.9898,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -1,
+      "row": 0,
+      "x_mm": -11.9949,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 0,
+      "row": 0,
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "x_mm": 11.9949,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "x_mm": 23.9898,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "x_mm": 35.9847,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 4,
+      "row": 0,
+      "x_mm": 47.9796,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "OPEN",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 5,
+      "row": 0,
+      "x_mm": 59.9745,
+      "y_mm": 0.0,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "OPEN"
+    },
+    {
+      "column": -5,
+      "row": 1,
+      "x_mm": -59.9745,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -4,
+      "row": 1,
+      "x_mm": -47.9796,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -3,
+      "row": 1,
+      "x_mm": -35.9847,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -2,
+      "row": 1,
+      "x_mm": -23.9898,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": -1,
+      "row": 1,
+      "x_mm": -11.9949,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "x_mm": 0.0,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "x_mm": 11.9949,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "x_mm": 23.9898,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "x_mm": 35.9847,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 4,
+      "row": 1,
+      "x_mm": 47.9796,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "CLOSED",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    },
+    {
+      "column": 5,
+      "row": 1,
+      "x_mm": 59.9745,
+      "y_mm": 24.2522,
+      "fully_on_wafer": true,
+      "alignment_8_0": "OPEN",
+      "alignment_10_0": "CLOSED",
+      "alignment_11_0": "CLOSED"
+    }
+  ],
+  "exposure_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      12,
+      0
+    ]
+  ],
+  "solid_background_layers": [],
+  "solid_background_scope": "none; outside-unit areas are empty",
+  "visual_wafer_contour_layer": [
+    9000,
+    0
+  ],
+  "removed_visual_guide_layers": [
+    [
+      9001,
+      0
+    ],
+    [
+      9002,
+      0
+    ]
+  ],
+  "visual_wafer_contour_width_um": 10.0,
+  "visual_wafer_contour_file": "wafer_contour_visual_only.gds",
+  "visual_wafer_contour_excluded_from_exposure": true,
+  "flat_length_um": 57500.0,
+  "flat_y_um": -70568.24710873865,
+  "alignment_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "electrode_gap_mask12": {
+    "layer": [
+      12,
+      0
+    ],
+    "polarity": "positive gaps; no wafer inversion",
+    "source": "saved chip frame minus raw Gen3 7/0 metal",
+    "electrode_gap_um": 5.0,
+    "exclusion": "gaps between the small optical cross centers, full chip height",
+    "source_exclusions_by_die_um": {
+      "1": {
+        "cross_x_um": [
+          -100.0,
+          100.0
+        ],
+        "strip_bounds_um": [
+          -100.0,
+          -2638.92,
+          100.0,
+          3208.57
+        ]
+      },
+      "2": {
+        "cross_x_um": [
+          -100.0,
+          100.0
+        ],
+        "strip_bounds_um": [
+          -100.0,
+          -8586.41,
+          100.0,
+          -2738.92
+        ]
+      },
+      "3": {
+        "cross_x_um": [
+          11976.0,
+          12176.0
+        ],
+        "strip_bounds_um": [
+          11976.0,
+          -2638.92,
+          12176.0,
+          3208.57
+        ]
+      },
+      "4": {
+        "cross_x_um": [
+          11976.0,
+          12176.0
+        ],
+        "strip_bounds_um": [
+          11976.0,
+          -8586.41,
+          12176.0,
+          -2738.92
+        ]
+      }
+    },
+    "source_area_um2": 4526964.8
+  },
+  "layer12_inverted": false,
+  "chip_text": {
+    "layer": [
+      8,
+      0
+    ],
+    "count": 132,
+    "format": "(column, row) chip_name",
+    "height_um": 180.0,
+    "scale_relative_to_previous": 1.5,
+    "scale_relative_to_initial_60um": 3.0,
+    "credit_block_move_source_um": [
+      0.0,
+      -1000.0
+    ],
+    "latest_credit_block_move_source_um": [
+      0.0,
+      -200.0
+    ],
+    "credit_lines": [
+      "Gen. 3: DUNES",
+      "Yiyang Zhi"
+    ],
+    "credit_line_count": 264,
+    "credit_offset_source_um": [
+      -50.0,
+      -440.0
+    ],
+    "credit_line_pitch_um": 225.0,
+    "credit_coordinate_table": "wafer_chip_credits.csv",
+    "offset_source_um": [
+      0.0,
+      200.0
+    ],
+    "orientation": "readable in source; then CW90 rotation and left-right mirror",
+    "source_die_names": {
+      "1": "Ca1",
+      "2": "Ca2",
+      "3": "Ba1",
+      "4": "Ba2"
+    },
+    "coordinate_table": "wafer_chip_labels.csv"
+  },
+  "scaling": false,
+  "clipping": false,
+  "layer3_x_overhang_um_per_side": 0.04,
+  "gds_sha256": {
+    "wafer_mask.gds": "72929c3529775f4f18701885d4f951a43c6fc4b5150026c8eea06abf8e1fc4a2",
+    "wafer_map.gds": "fde38db64a42a1366780470fa9e434547a2ffd4d6bc4728719ab0a0ba9d3af36",
+    "wafer_contour_visual_only.gds": "4a4282e5ce417c8adf88b9255a5a665f8edc0d49d8e737e48a7381f830739776",
+    "wafer_mask_alignment_open.gds": "4dd56e215f1c9b4b779886c8a9a9ff6be80c03c860363d6ccb88ffa559b544a3",
+    "wafer_mask_alignment_closed.gds": "44c0e28b9e77dc1ec50865b04a069f956de396019b5fd243752f2bcda1f189a8",
+    "wafer_mask_8_0.gds": "085b30cd20529d12873619d5ff1a45375116e332a1bd2d01d526e6133121bc46",
+    "wafer_mask_10_0.gds": "3d718b2d37a6fc0430c148a6799250bfc43d8a921ec072f9336d632a3a88fe7a",
+    "wafer_mask_11_0.gds": "6ca6573e1e1231af9e821b095dd71b4d7cbe13c2b1d0953ae9c7a741350750e4",
+    "wafer_mask_12_0.gds": "1ca62f11abcd1ac096a49df26d7f3287ceaf1fae36ada33bde5d5057d1640e1e",
+    "device_unit_alignment_open.gds": "c21c112e50be18db4041eab9ef68987ab55a230d5569a9c6885d3c7cb0eb42b2",
+    "device_unit_alignment_closed.gds": "7422b4f892afb06ea0d052c0ac9f1491bbc667c484bf1fe61b5b26cd9c59b2e3"
+  },
+  "layer12_raw_electrode_gaps_verified": true,
+  "layer12_cross_x_exclusions_verified": true,
+  "layer12_positive_no_inversion_verified": true,
+  "layer12_wafer_placements_verified": 33,
+  "existing_mask_layers_and_text_unchanged_verified": true
+}

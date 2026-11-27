@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "layer9_inverted": false,
+  "layer9_exact_source_transform_verified": true,
+  "layer9_polarity_preserved": true,
+  "layer9_all_33_units_verified": true,
+  "layer9_no_layer10_clearance": true,
+  "layer9_flat_reference_verified": true,
+  "other_exposure_layers_unchanged": true,
+  "chip_text_and_unit_positions_unchanged": true,
+  "single_layer_gap_export_verified": true
+}

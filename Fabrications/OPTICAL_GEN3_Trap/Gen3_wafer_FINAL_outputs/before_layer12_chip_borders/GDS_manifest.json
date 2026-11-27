@@ -1,0 +1,62 @@
+{
+  "Gen3_device_die_90_FINAL_WAFER.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "device_source_alignment_closed.gds": {
+    "sha256": "91551f01669eee0d5b142b619fe8f6b7ad468d8acb678396d61a1abbc1b6f286",
+    "bytes": 3905390
+  },
+  "device_source_alignment_open.gds": {
+    "sha256": "2024a1568b5dc3e371a60737174192c2d6d09d15471582b931ad3e734b053fa0",
+    "bytes": 3916268
+  },
+  "device_unit_alignment_closed.gds": {
+    "sha256": "44a8bf45b469ef5e45e8910dfdb8aa4dce96ec4abc21f52de430d4428c980a38",
+    "bytes": 3903944
+  },
+  "device_unit_alignment_open.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "device_unit_cell.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "wafer_contour_visual_only.gds": {
+    "sha256": "d0ef54ec786511e1cdfca1e658758cbbe597b488b148a5bacba7bd7d05661aca",
+    "bytes": 9802
+  },
+  "wafer_map.gds": {
+    "sha256": "b4d226bf9e64d88287e8c4eed2c4a54e0f8411b187351fb1dc5daa9ddab5e52f",
+    "bytes": 4622074
+  },
+  "wafer_mask.gds": {
+    "sha256": "db3762b1c4f83d716e352be979fe9a4571b926bd76ad90756c755b1de44348bd",
+    "bytes": 4612324
+  },
+  "wafer_mask_10_0.gds": {
+    "sha256": "27b9e3ff4a894ee5c1c555199c1967e040697c7b1063763f009ea97a90b035ff",
+    "bytes": 8252
+  },
+  "wafer_mask_11_0.gds": {
+    "sha256": "2828bbeb1d98d8c228691763717190b9f2efa49c4d8a367ada92b3e6535ad663",
+    "bytes": 155260
+  },
+  "wafer_mask_12_0.gds": {
+    "sha256": "bcec1fef40855b8d8c3033ddfab8ef6b2932a5d32098daee5563b4d46e135328",
+    "bytes": 8380
+  },
+  "wafer_mask_8_0.gds": {
+    "sha256": "e46eaba5c9b88c02cf777fda6bd3f3b51d277b5e27b2c91f1b6f43ad28a265c3",
+    "bytes": 714708
+  },
+  "wafer_mask_alignment_closed.gds": {
+    "sha256": "c48f725bebc600628fd11381dd17e442f93e27efb5172a77f176cc9faf416403",
+    "bytes": 4599268
+  },
+  "wafer_mask_alignment_open.gds": {
+    "sha256": "aa9155191d6cf78b241bd5a83203862a51babad998ce792fa1dc9fc5325d6106",
+    "bytes": 4611940
+  }
+}

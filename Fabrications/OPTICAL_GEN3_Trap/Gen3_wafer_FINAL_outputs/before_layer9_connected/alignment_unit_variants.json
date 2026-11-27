@@ -1,0 +1,15 @@
+{
+  "selected_mode": "OPEN",
+  "footprint_um": [
+    11994.9,
+    24252.2
+  ],
+  "unit_files": {
+    "OPEN": "device_unit_alignment_open.gds",
+    "CLOSED": "device_unit_alignment_closed.gds"
+  },
+  "reports": {
+    "OPEN": "device_unit_alignment_open.json",
+    "CLOSED": "device_unit_alignment_closed.json"
+  }
+}

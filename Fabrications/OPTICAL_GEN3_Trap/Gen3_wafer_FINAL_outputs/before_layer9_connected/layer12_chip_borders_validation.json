@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "layer12_chip_borders_verified": true,
+  "only_layer12_geometry_changed": true,
+  "all_previous_layer12_apertures_preserved": true,
+  "layer12_no_vias_verified": true,
+  "all_other_source_and_prepared_layers_unchanged": true,
+  "all_other_wafer_exposure_layers_unchanged": true,
+  "all_alignment_locations_unchanged": true,
+  "labels_credits_positions_and_flat_text_unchanged": true,
+  "all_four_exposure_files_verified": true,
+  "border_definition": "full nominal unit rectangle minus four die interiors, matching prepared8/0",
+  "nominal_unit_um": [
+    11994.9,
+    24252.2
+  ],
+  "chip_border_area_um2": 10784552.82
+}

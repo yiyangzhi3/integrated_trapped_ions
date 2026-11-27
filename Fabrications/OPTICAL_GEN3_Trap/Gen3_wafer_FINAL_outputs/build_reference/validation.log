@@ -1,0 +1,8 @@
+PASS: FINAL source 12/0 exactly equals eight optical and four 11/0 input openings, excluding 124 VIAs and monitor; 8/0 and 10/0 optical areas are filled.
+PASS: open current FINAL source preserved; exact CW90 -> L/R mirror; only8/10 complemented; 11/12 positive; all four alignment patterns match.
+PASS: closed current FINAL source preserved; exact CW90 -> L/R mirror; only8/10 complemented; 11/12 positive; all four alignment patterns match.
+PASS: 8/0 full 33-unit exposure exact, correct independent OPEN locations, no outside fill/guides.
+PASS: 10/0 full 33-unit exposure exact, correct independent OPEN locations, no outside fill/guides.
+PASS: 11/0 full 33-unit exposure exact, correct independent OPEN locations, no outside fill/guides.
+PASS: 12/0 full 33-unit exposure exact, correct independent OPEN locations, no outside fill/guides.
+PASS: 132 chips, 4092 VIAs, 452 positive12 apertures, unchanged text/positions, 180 um source-oriented labels, visual-only flat/wafer contour, original notebooks and older exports untouched.

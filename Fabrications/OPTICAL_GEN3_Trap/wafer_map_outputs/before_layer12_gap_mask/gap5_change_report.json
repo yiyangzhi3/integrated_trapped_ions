@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "electrode_gap_um": {
+    "before": 8,
+    "after": 5
+  },
+  "central_dc_bounds_source_um": [
+    0.0,
+    0.0,
+    5082.87,
+    94.0
+  ],
+  "segmented_dc_widths_um": [
+    112,
+    212
+  ],
+  "segmented_dc_height_um": 134,
+  "rf_rail_widths_um": {
+    "upper": 94.0,
+    "lower": 113.0,
+    "return": 234.0
+  },
+  "chip_bounds_source_um": [
+    -4675.13,
+    -2589.5480000000002,
+    6324.87,
+    3257.942
+  ],
+  "chip_bounds_export_um": [
+    0.0,
+    -412.9200000000001,
+    11000.0,
+    5434.57
+  ],
+  "all_bonding_pad_coordinates_unchanged": true,
+  "approved_movements_um": {
+    "upper_rf_y": -3,
+    "lower_rf_y": 3,
+    "rf_return_x": -3,
+    "upper_segmented_dc_y": -6,
+    "lower_segmented_dc_y": 6,
+    "segment_x_shift_per_index": -3,
+    "segmented_array_span_reduction": 27
+  },
+  "routing_note": "Horizontal fan-out turn levels and pad endpoints preserved; first legs reconnect the repositioned DC bodies.",
+  "additional_consequences": {
+    "pad_border_ground_web_um": {
+      "before": 500,
+      "after": 503
+    },
+    "pad_row_and_route_ground_web_um": {
+      "before": 50,
+      "after": 56
+    }
+  },
+  "optical_clearances_um": {
+    "before": [
+      5.128,
+      5
+    ],
+    "after": [
+      5.128,
+      5
+    ]
+  },
+  "unchanged_source_layers": [
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      300,
+      0
+    ],
+    [
+      400,
+      0
+    ],
+    [
+      500,
+      0
+    ]
+  ],
+  "unchanged_vias_per_unit": 124,
+  "unchanged_vias_wafer": 4092,
+  "wafer_alignment_selections_text_contour_and_no_fill_preserved": true,
+  "downstream_parameter_file": "/Users/yiyangzhi/Library/CloudStorage/GoogleDrive-yiyang_zhi3@berkeley.edu/My Drive/Ming Wu Integrated Photonics Group/GDS files/ITI_ChipScale/Barium_90um_FINAL/trap_parameters.json",
+  "backup_directory": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/wafer_map_outputs/before_gap5_fixed_center_and_widths"
+}

@@ -1,0 +1,83 @@
+{
+  "layer": [
+    12,
+    0
+  ],
+  "polarity": "positive gaps; no wafer inversion",
+  "source": "saved chip frame minus raw Gen3 7/0 metal",
+  "electrode_gap_um": 5.0,
+  "exclusion": "only central-DC/RF interfaces between small optical cross X centers; segmented-DC/RF and other gaps retained",
+  "segmented_dc_rf_gaps_between_crosses": "filled, subject to original 10/0 inward margin",
+  "layer10_margin_um": 100.0,
+  "margin_reference": "original source 10/0 filled ground plane before wafer polarity inversion",
+  "source_exclusions_by_die_um": {
+    "1": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_dc_rf_area_um2": 2000.0,
+      "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
+      "other_gaps_retained_between_crosses_um2": 42710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "2": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "excluded_dc_rf_area_um2": 2000.0,
+      "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
+      "other_gaps_retained_between_crosses_um2": 42710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "3": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_dc_rf_area_um2": 2000.0,
+      "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
+      "other_gaps_retained_between_crosses_um2": 42710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    },
+    "4": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "excluded_dc_rf_area_um2": 2000.0,
+      "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
+      "other_gaps_retained_between_crosses_um2": 42710.0,
+      "margin_removed_gap_area_um2": 244375.62
+    }
+  },
+  "source_area_um2": 3720302.32,
+  "status": "passed",
+  "source_chip_count": 4,
+  "wafer_unit_count": 33,
+  "wafer_chip_count": 132,
+  "gap_geometry_unchanged": true,
+  "local_margin_exception": false,
+  "alignment_pattern_matches_layer": [
+    8,
+    0
+  ],
+  "alignment_selection_follows_layer": [
+    8,
+    0
+  ],
+  "alignment_open_units": [
+    [
+      -5,
+      -1
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "all_other_layers_unchanged": true,
+  "dedicated_wafer_gds": "wafer_mask_12_0.gds",
+  "wafer_area_um2": 124754936.55999999
+}

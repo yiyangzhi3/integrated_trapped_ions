@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "columns": 11,
+  "rows": 3,
+  "shared_units": 33,
+  "nominal_unit_um": [
+    11994.9,
+    24252.2
+  ],
+  "center_unit_origin_um": [
+    0,
+    0
+  ],
+  "wafer_diameter_um": 152400,
+  "flat_direction": "-Y",
+  "transformation": [
+    "left-right mirror",
+    "90 degrees clockwise",
+    "center at origin"
+  ],
+  "inverted_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "inversion_boundary": "full nominal unit rectangle",
+  "scaling": false,
+  "clipping": false,
+  "layer3_x_overhang_um_per_side": 0.04,
+  "via_openings_per_unit": 124,
+  "wafer_via_openings": 4092,
+  "fully_on_wafer": 33,
+  "original_device_source_unchanged": true,
+  "original_device_notebook_byte_identical": true,
+  "layers": [
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      300,
+      0
+    ],
+    [
+      400,
+      0
+    ],
+    [
+      500,
+      0
+    ]
+  ],
+  "unit_gds_sha256": "9f1edf486077ccbccf1501614ff8bf086e467e9d87451de7deb92af2458f3230",
+  "wafer_mask_sha256": "ada8b68d086e65d6f2da62a30488b9d9f2a1c6340eb530030deb786ceabb431d",
+  "wafer_map_sha256": "e59d003d51cfc9e2b4a15176b23ffb430f4ab0038a678c4c0598c276f47b038d",
+  "global_beam_border_slots": {
+    "layer": [
+      10,
+      0
+    ],
+    "definition": "outset(global 11/0 opening, 3 um) minus global 11/0 opening",
+    "width_um": 3,
+    "per_unit": 4,
+    "wafer_total": 132,
+    "source_slot_area_um2": 2016,
+    "wafer_slot_area_um2": 66528
+  }
+}

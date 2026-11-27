@@ -1,0 +1,114 @@
+{
+  "Gen3_device_die_90_FINAL_WAFER.gds": {
+    "sha256": "4cf1cb93eb09c8f744ec3e43e3cd4a1e17591c25ec8c523063b29298836608c4",
+    "bytes": 3937704
+  },
+  "Gen3_device_die_90_FINAL_WAFER_before_bf23ffd905c6.gds": {
+    "sha256": "bf23ffd905c6d055adee950b1d6439145a9eab830a419bf74226db73518dd4d1",
+    "bytes": 3916328
+  },
+  "Gen3_device_die_90_FINAL_WAFER_before_dcff892858ca.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "device_source_alignment_closed.gds": {
+    "sha256": "9783d7518013f3869c4c5520008a9b521681dfbc2e191cd5c41e99f3bc0bfe1d",
+    "bytes": 3926222
+  },
+  "device_source_alignment_closed_before_39b28eaaf449.gds": {
+    "sha256": "39b28eaaf449e3d419f0b4819d57291b37672182f707d62c9ca895d815a388ec",
+    "bytes": 3905486
+  },
+  "device_source_alignment_closed_before_91551f01669e.gds": {
+    "sha256": "91551f01669eee0d5b142b619fe8f6b7ad468d8acb678396d61a1abbc1b6f286",
+    "bytes": 3905390
+  },
+  "device_source_alignment_open.gds": {
+    "sha256": "25cb7e12444eaa3224068c6591162c582f6410f72fedd08324585798fc1e846d",
+    "bytes": 3937100
+  },
+  "device_source_alignment_open_before_2024a1568b5d.gds": {
+    "sha256": "2024a1568b5dc3e371a60737174192c2d6d09d15471582b931ad3e734b053fa0",
+    "bytes": 3916268
+  },
+  "device_source_alignment_open_before_7b53925a5775.gds": {
+    "sha256": "7b53925a57750f785920aac898379f7a02625420695d919e2d392bc7d99d774a",
+    "bytes": 3916364
+  },
+  "device_unit_alignment_closed.gds": {
+    "sha256": "4ad4747f665cb9231241106c52a92d616e63559cbd2e032d28fcf24d13efbdd0",
+    "bytes": 3925416
+  },
+  "device_unit_alignment_closed_before_08e0a6abf9fa.gds": {
+    "sha256": "08e0a6abf9facb371480af72cc841ff12b4629caa4d1b38440d27b5dd7e0a343",
+    "bytes": 3904040
+  },
+  "device_unit_alignment_closed_before_44a8bf45b469.gds": {
+    "sha256": "44a8bf45b469ef5e45e8910dfdb8aa4dce96ec4abc21f52de430d4428c980a38",
+    "bytes": 3903944
+  },
+  "device_unit_alignment_open.gds": {
+    "sha256": "4cf1cb93eb09c8f744ec3e43e3cd4a1e17591c25ec8c523063b29298836608c4",
+    "bytes": 3937704
+  },
+  "device_unit_alignment_open_before_bf23ffd905c6.gds": {
+    "sha256": "bf23ffd905c6d055adee950b1d6439145a9eab830a419bf74226db73518dd4d1",
+    "bytes": 3916328
+  },
+  "device_unit_alignment_open_before_dcff892858ca.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "device_unit_cell.gds": {
+    "sha256": "4cf1cb93eb09c8f744ec3e43e3cd4a1e17591c25ec8c523063b29298836608c4",
+    "bytes": 3937704
+  },
+  "device_unit_cell_before_bf23ffd905c6.gds": {
+    "sha256": "bf23ffd905c6d055adee950b1d6439145a9eab830a419bf74226db73518dd4d1",
+    "bytes": 3916328
+  },
+  "device_unit_cell_before_dcff892858ca.gds": {
+    "sha256": "dcff892858ca87c37fe866270248699ef953de8707fb934e6e0d571fa31a9503",
+    "bytes": 3916232
+  },
+  "wafer_contour_visual_only.gds": {
+    "sha256": "f7031c0538f66f884a8efed7f478158515709a9ffc81bfee892baf6ca76ba8d2",
+    "bytes": 9802
+  },
+  "wafer_map.gds": {
+    "sha256": "91ccf32b0e1d0eac8cf33c1118b5fb8677dc8374c56f4e9b392174b2cd66cf5a",
+    "bytes": 4645514
+  },
+  "wafer_mask.gds": {
+    "sha256": "5ad2534b22d7eb38a04665c67b014b3c3fdda0db140b5d869c29be40527654a1",
+    "bytes": 4635764
+  },
+  "wafer_mask_10_0.gds": {
+    "sha256": "24a13f7f1d58c3aab2797a5451919c80b8d0855bf2650465226caec1eca69d21",
+    "bytes": 8252
+  },
+  "wafer_mask_11_0.gds": {
+    "sha256": "63ae8196662214ab1842cda4985296853d20f71491bb703d12574a7436cdd76c",
+    "bytes": 155260
+  },
+  "wafer_mask_12_0.gds": {
+    "sha256": "796c18bc0109ef674cee812bee8fba8d57d758900fd2fb3c8b7d4598143fff9f",
+    "bytes": 8476
+  },
+  "wafer_mask_8_0.gds": {
+    "sha256": "5979db736760f4a462d0f88de2028900835b0a5bffe5184e6f99683d616d1d97",
+    "bytes": 714708
+  },
+  "wafer_mask_9_0.gds": {
+    "sha256": "cc9a2d983153ec286c8f096fc3d141d2105b3ec1165aadcddbe12393be5afe8a",
+    "bytes": 25556
+  },
+  "wafer_mask_alignment_closed.gds": {
+    "sha256": "0b1e230e802e6889ebabbe36b2ab15ea982d32f616a3ab674bacb92b4bfc29a3",
+    "bytes": 4622708
+  },
+  "wafer_mask_alignment_open.gds": {
+    "sha256": "fc8d99003a46ae6a6297ffb3f8780e7ea1d83c90b0afd298cd6a2e63ce97e68c",
+    "bytes": 4635380
+  }
+}

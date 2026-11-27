@@ -1,0 +1,128 @@
+{
+  "cell_name": "DEVICE_WAFER_UNIT",
+  "source_center_um": [
+    4250.0,
+    -2688.92
+  ],
+  "source_bounds_um": [
+    -7876.0,
+    -8686.41,
+    16376.0,
+    3308.57
+  ],
+  "source_size_um": [
+    24252.0,
+    11994.98
+  ],
+  "footprint_um": [
+    11994.9,
+    24252.2
+  ],
+  "dbu_um": 0.001,
+  "layer3_x_overhang_um": 0.04,
+  "transform_order": [
+    "rotate 90 degrees clockwise about device center",
+    "mirror left-right",
+    "center at (0,0)"
+  ],
+  "coordinate_rule": "x_out = -(y_source - center_y); y_out = -(x_source - center_x)",
+  "inversion_domain": "unit_cell",
+  "layer10_inversion_domain": "four die interiors; chip borders and streets excluded",
+  "source_die_bounds_um": [
+    [
+      -7776.0,
+      -2638.92,
+      4200.0,
+      3208.57
+    ],
+    [
+      -7776.0,
+      -8586.41,
+      4200.0,
+      -2738.92
+    ],
+    [
+      4300.0,
+      -2638.92,
+      16276.0,
+      3208.57
+    ],
+    [
+      4300.0,
+      -8586.41,
+      16276.0,
+      -2738.92
+    ]
+  ],
+  "chip_borders_included": {
+    "8/0": true,
+    "10/0": false
+  },
+  "layer10_outline_band": {
+    "source_layer": [
+      11,
+      0
+    ],
+    "scope": "global-beam optical openings only",
+    "opening_count": 0,
+    "half_width_um": 2.5,
+    "total_width_um": 5.0,
+    "source_bounds_um": [],
+    "band_area_um2": 0.0
+  },
+  "inverted_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "source_via_count": 124,
+  "layer11_polarity": "preserved from source; not inverted",
+  "layers": {
+    "1/0": {
+      "source_um2": 1524274.295156,
+      "output_um2": 1524274.295156,
+      "inverted": false
+    },
+    "3/0": {
+      "source_um2": 11656683.374416,
+      "output_um2": 11656683.374416,
+      "inverted": false
+    },
+    "8/0": {
+      "source_um2": 267153736.268544,
+      "output_um2": 23748977.511455998,
+      "inverted": true
+    },
+    "10/0": {
+      "source_um2": 244884746.44,
+      "output_um2": 35233414.519999996,
+      "inverted": true
+    },
+    "11/0": {
+      "source_um2": 5802814.33992,
+      "output_um2": 5802814.33992,
+      "inverted": false
+    },
+    "300/0": {
+      "source_um2": 69.091528,
+      "output_um2": 69.091528,
+      "inverted": false
+    },
+    "400/0": {
+      "source_um2": 34615.064,
+      "output_um2": 34615.064,
+      "inverted": false
+    },
+    "500/0": {
+      "source_um2": 8494.781248,
+      "output_um2": 8494.781248,
+      "inverted": false
+    }
+  },
+  "gds_sha256": "4dd71c1d0ff01a8166f8cd819bdd0b36602e35192496b1302d5239a1d8136003"
+}

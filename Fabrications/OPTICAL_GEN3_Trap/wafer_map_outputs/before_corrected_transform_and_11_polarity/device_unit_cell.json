@@ -1,0 +1,88 @@
+{
+  "cell_name": "DEVICE_WAFER_UNIT",
+  "source_center_um": [
+    4250.0,
+    -2688.92
+  ],
+  "source_bounds_um": [
+    -7876.0,
+    -8686.41,
+    16376.0,
+    3308.57
+  ],
+  "source_size_um": [
+    24252.0,
+    11994.98
+  ],
+  "footprint_um": [
+    11994.9,
+    24252.2
+  ],
+  "dbu_um": 0.001,
+  "layer3_x_overhang_um": 0.04,
+  "transform_order": [
+    "mirror left-right about device center",
+    "rotate 90 degrees clockwise",
+    "center at (0,0)"
+  ],
+  "coordinate_rule": "x_out = y_source - center_y; y_out = x_source - center_x",
+  "inversion_domain": "unit_cell",
+  "inverted_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "source_via_count": 124,
+  "layers": {
+    "1/0": {
+      "source_um2": 1524274.295156,
+      "output_um2": 1524274.295156,
+      "inverted": false
+    },
+    "3/0": {
+      "source_um2": 11656683.374416,
+      "output_um2": 11656683.374416,
+      "inverted": false
+    },
+    "8/0": {
+      "source_um2": 264334861.388544,
+      "output_um2": 26567852.391456,
+      "inverted": true
+    },
+    "10/0": {
+      "source_um2": 245932601.79999998,
+      "output_um2": 44970111.98,
+      "inverted": true
+    },
+    "11/0": {
+      "source_um2": 4810334.33992,
+      "output_um2": 286092379.44008,
+      "inverted": true
+    },
+    "300/0": {
+      "source_um2": 69.091528,
+      "output_um2": 69.091528,
+      "inverted": false
+    },
+    "400/0": {
+      "source_um2": 34615.064,
+      "output_um2": 34615.064,
+      "inverted": false
+    },
+    "500/0": {
+      "source_um2": 8494.781248,
+      "output_um2": 8494.781248,
+      "inverted": false
+    }
+  },
+  "gds_sha256": "20c9327a71824214675e4c231d064ef22bcfd76588daf7c0f10fc3eca08fe81e"
+}

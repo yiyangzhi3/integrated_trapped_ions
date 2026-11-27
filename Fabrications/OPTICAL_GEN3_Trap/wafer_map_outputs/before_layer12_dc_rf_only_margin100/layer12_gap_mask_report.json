@@ -1,0 +1,68 @@
+{
+  "layer": [
+    12,
+    0
+  ],
+  "polarity": "positive gaps; no wafer inversion",
+  "source": "saved chip frame minus raw Gen3 7/0 metal",
+  "electrode_gap_um": 5.0,
+  "exclusion": "gaps between the small optical cross centers, full chip height",
+  "source_exclusions_by_die_um": {
+    "1": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "strip_bounds_um": [
+        -100.0,
+        -2638.92,
+        100.0,
+        3208.57
+      ]
+    },
+    "2": {
+      "cross_x_um": [
+        -100.0,
+        100.0
+      ],
+      "strip_bounds_um": [
+        -100.0,
+        -8586.41,
+        100.0,
+        -2738.92
+      ]
+    },
+    "3": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "strip_bounds_um": [
+        11976.0,
+        -2638.92,
+        12176.0,
+        3208.57
+      ]
+    },
+    "4": {
+      "cross_x_um": [
+        11976.0,
+        12176.0
+      ],
+      "strip_bounds_um": [
+        11976.0,
+        -8586.41,
+        12176.0,
+        -2738.92
+      ]
+    }
+  },
+  "source_area_um2": 4526964.8,
+  "status": "passed",
+  "source_chip_count": 4,
+  "wafer_unit_count": 33,
+  "wafer_chip_count": 132,
+  "all_existing_layers_unchanged": true,
+  "dedicated_wafer_gds": "wafer_mask_12_0.gds",
+  "wafer_area_um2": 149389838.4
+}

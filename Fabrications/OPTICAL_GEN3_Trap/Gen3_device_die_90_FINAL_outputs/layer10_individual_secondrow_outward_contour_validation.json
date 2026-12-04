@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "outward_width_um": 3.0,
+  "inward_width_um": 0.0,
+  "added_individual_die_numbers": [
+    2,
+    4
+  ],
+  "all_individual_die_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_optical_contour_count": 8,
+  "added_band_area_um2": 2617.008,
+  "first_row_and_global_contours_preserved": true,
+  "all_other_layers_unchanged": true,
+  "all_vias_preserved": true,
+  "exports": {
+    "device_source_alignment_open.gds": {
+      "only_two_second_row_bands_changed": true,
+      "before_sha256": "fa8b9dd64d3bf05daf64d48585b81d8416714cd99cb9433dd0632607c3d1b1dc",
+      "after_sha256": "5926e7d85b56c748d2d6d50112446aa27692ab9111729af47c3a554373740e03"
+    },
+    "device_source_alignment_closed.gds": {
+      "only_two_second_row_bands_changed": true,
+      "before_sha256": "7a0686f827524ee4198af8db5fa79d06494b20e38f864df7f37258c8c9fa22a9",
+      "after_sha256": "ac65e2398ec8b7fa6b0a5b0bc0ad233f715a22688eaf7ba891bf2e5e1eda24bd"
+    },
+    "Gen3_device_die_90_FINAL.gds": {
+      "only_two_second_row_bands_changed": true,
+      "before_sha256": "fa8b9dd64d3bf05daf64d48585b81d8416714cd99cb9433dd0632607c3d1b1dc",
+      "after_sha256": "5926e7d85b56c748d2d6d50112446aa27692ab9111729af47c3a554373740e03"
+    }
+  },
+  "rerun_verified": true
+}

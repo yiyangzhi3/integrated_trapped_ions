@@ -1,0 +1,379 @@
+{
+  "status": "superseded_monitor_square_moved_from_13_to_9",
+  "audit_date_local": "2026-11-29",
+  "checks": {
+    "fresh_trap_matches_saved_export": true,
+    "electrical_isolation_at_least5um": true,
+    "fresh_prepared_units_match_all_current_layers": true,
+    "fresh_wafer_map_matches_all_six_masks": true,
+    "single_layer_one_flat_cell_no_references_or_guides": true,
+    "gds_grid_um": 0.001,
+    "monitor_counts": {
+      "11/0": 16,
+      "13/0": 17
+    },
+    "exclusive_squares_and_shared_streets": true,
+    "alignment_open_units": {
+      "8/0": [
+        [
+          -5,
+          -1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "9/0": [
+        [
+          -3,
+          -1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "10/0": [
+        [
+          -4,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "11/0": [
+        [
+          -5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "12/0": [
+        [
+          -4,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "13/0": [
+        [
+          -2,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "all4092_vias_intact_on_both_ground_planes": true,
+    "no_geometry_modified": true,
+    "all_224_zero_distance_markers_confined_to_polygon_text": true,
+    "all_2112_sub5um_width_markers_on_requested_4um_strips": true
+  },
+  "design": {
+    "central_dc_width_um": 102,
+    "rf_upper_lower_width_um": [
+      102,
+      122
+    ],
+    "central_dc_center_source_um": [
+      2541.435,
+      47.0
+    ],
+    "bottom_pad_shift_um": [
+      100,
+      0
+    ],
+    "optical_margin_um": 4,
+    "layer10_strip_inward_outward_um": [
+      2,
+      2
+    ],
+    "minimum_radial_edge_clearance_um": 862.8982659108442,
+    "minimum_flat_edge_clearance_um": 2000.0001087386481
+  },
+  "record_integrity": {
+    "8": {
+      "cells": 1,
+      "cell_name": "TRAP",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 4486,
+      "max_vertices_including_close": 665,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    },
+    "9": {
+      "cells": 1,
+      "cell_name": "GAP",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 201,
+      "max_vertices_including_close": 665,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    },
+    "10": {
+      "cells": 1,
+      "cell_name": "GND",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 729,
+      "max_vertices_including_close": 24,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    },
+    "11": {
+      "cells": 1,
+      "cell_name": "VIAS",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 4458,
+      "max_vertices_including_close": 145,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    },
+    "12": {
+      "cells": 1,
+      "cell_name": "CLEAR",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 366,
+      "max_vertices_including_close": 41,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    },
+    "13": {
+      "cells": 1,
+      "cell_name": "BORDER_INPUT",
+      "references": 0,
+      "paths": 0,
+      "text_elements": 0,
+      "zero_area_polygons": 0,
+      "polygons": 102,
+      "max_vertices_including_close": 45,
+      "dbu_um": 0.001,
+      "physical_precision_m": 1e-09
+    }
+  },
+  "feature_screen": {
+    "8": {
+      "width_below5um_count": 0,
+      "width_zero_distance_markers": 224,
+      "minimum_finite_width_below5um": null,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 224,
+      "minimum_finite_space_below5um": null
+    },
+    "9": {
+      "width_below5um_count": 0,
+      "width_zero_distance_markers": 0,
+      "minimum_finite_width_below5um": null,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 0,
+      "minimum_finite_space_below5um": null
+    },
+    "10": {
+      "width_below5um_count": 2112,
+      "width_zero_distance_markers": 0,
+      "minimum_finite_width_below5um": 4.0,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 0,
+      "minimum_finite_space_below5um": null
+    },
+    "11": {
+      "width_below5um_count": 0,
+      "width_zero_distance_markers": 0,
+      "minimum_finite_width_below5um": null,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 0,
+      "minimum_finite_space_below5um": null
+    },
+    "12": {
+      "width_below5um_count": 0,
+      "width_zero_distance_markers": 0,
+      "minimum_finite_width_below5um": null,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 0,
+      "minimum_finite_space_below5um": null
+    },
+    "13": {
+      "width_below5um_count": 0,
+      "width_zero_distance_markers": 0,
+      "minimum_finite_width_below5um": null,
+      "space_below5um_count": 0,
+      "space_zero_distance_markers": 0,
+      "minimum_finite_space_below5um": null
+    }
+  },
+  "findings": [
+    {
+      "layer": [
+        8,
+        0
+      ],
+      "type": "zero_distance_topology_markers",
+      "details": {
+        "width_below5um_count": 0,
+        "width_zero_distance_markers": 224,
+        "minimum_finite_width_below5um": null,
+        "space_below5um_count": 0,
+        "space_zero_distance_markers": 224,
+        "minimum_finite_space_below5um": null
+      },
+      "classification": "Polygon text only; none on the device geometry."
+    },
+    {
+      "layer": [
+        10,
+        0
+      ],
+      "type": "finite_features_below_5um",
+      "details": {
+        "width_below5um_count": 2112,
+        "width_zero_distance_markers": 0,
+        "minimum_finite_width_below5um": 4.0,
+        "space_below5um_count": 0,
+        "space_zero_distance_markers": 0,
+        "minimum_finite_space_below5um": null
+      },
+      "classification": "Requested 4 um strips only (2 um inward + 2 um outward)."
+    }
+  ],
+  "limitations": [
+    "No mask-shop minimum-feature rule deck, physical clear/chrome tone or viewing-side requirement supplied."
+  ],
+  "files": {
+    "DUNES_FINAL_TRAP.gds": {
+      "layer": [
+        8,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_8_0.gds",
+      "sha256": "6466e44879436e92210b1b7fe645acfd05b5135d8d34bb1b68085564b41b1f6d",
+      "bytes": 1406878
+    },
+    "DUNES_FINAL_TRENCH.gds": {
+      "layer": [
+        9,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_9_0.gds",
+      "sha256": "b773a52a97f2e6fb16209e32889d64f2128fe7d666aa3081fb31a9475834c7a9",
+      "bytes": 713630
+    },
+    "DUNES_FINAL_GND.gds": {
+      "layer": [
+        10,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_10_0.gds",
+      "sha256": "55f238042c6b7f871ad49266bbcfb37e7f2c6b4a8d65588941352e5c96ce277e",
+      "bytes": 84254
+    },
+    "DUNES_FINAL_VIA.gds": {
+      "layer": [
+        11,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_11_0.gds",
+      "sha256": "9db82d081ced4a0ee9c2ceab9e83c818d2190aa93b02a77ba82973bfa5b03293",
+      "bytes": 4890622
+    },
+    "DUNES_FINAL_CLEAR.gds": {
+      "layer": [
+        12,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_12_0.gds",
+      "sha256": "bd7e240499816f458d8caddf99e5553ce485f1f7334412ef3cb542ec09b83705",
+      "bytes": 45184
+    },
+    "DUNES_FINAL_DICE.gds": {
+      "layer": [
+        13,
+        0
+      ],
+      "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_13_0.gds",
+      "sha256": "1abfc474a043807b1ad7d80f0640b414806314802702532864f2677ce1525a4b",
+      "bytes": 20390
+    }
+  },
+  "input_sha256": {
+    "/Users/yiyangzhi/Desktop/ITI/Gen3_90_WAFER.ipynb": "72822a2e4c36048ed28f7abdf22d2fcb38897af75b14b69d3d37a0114c083cf1",
+    "/Users/yiyangzhi/Desktop/ITI/Gen3_device_die_90_FINAL.ipynb": "5cf843ac5c56ee54a2a61e48dee9b227c47c3adf42f1d4f61e6da1685283f6eb",
+    "/Users/yiyangzhi/Desktop/ITI/Gen3_device_die_90_FINAL_WAFER.ipynb": "d3b4561de78718ac549d50d40865331b3c580e7b47f1a46cf047dd6d395efc03",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_Wafer_MAP_FINAL.ipynb": "7be126be8e5c5bb63a820559c556e9222d3bdf1434c99db74d4e02176ae4a2a9",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/wafer_map.py": "b76eae3ec23ad3c0eff53074e4683381f52efc1443013b1346b811f96c92d0d5",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/alignment_variants.py": "162e061dd13f347ac6ae527add5067101393fd9c9ea582e9ebae69cafe1dd21d",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/device_wafer_mask.py": "a7576f631485562d00a3d73122ef0684ad2f9a9c2ec16d6675f665bd1c69b54b",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_8_0.gds": "6466e44879436e92210b1b7fe645acfd05b5135d8d34bb1b68085564b41b1f6d",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_9_0.gds": "b773a52a97f2e6fb16209e32889d64f2128fe7d666aa3081fb31a9475834c7a9",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_10_0.gds": "55f238042c6b7f871ad49266bbcfb37e7f2c6b4a8d65588941352e5c96ce277e",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_11_0.gds": "9db82d081ced4a0ee9c2ceab9e83c818d2190aa93b02a77ba82973bfa5b03293",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_12_0.gds": "bd7e240499816f458d8caddf99e5553ce485f1f7334412ef3cb542ec09b83705",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_13_0.gds": "1abfc474a043807b1ad7d80f0640b414806314802702532864f2677ce1525a4b",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask.gds": "2f4e1402ab5b1396b38fa650ca97e996e22122df470b38e54d1607d45ccb154d",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_90_WAFER_outputs/trap.gds": "ba26e85be7b7f5e1d0943210faaaa8dee3cd8e70d0f6796e1cb3bf6dbf7c36f4",
+    "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_90_WAFER_outputs/trap_parameters.json": "901722f8579e9da537e13fd95f8c3e5ed15d61de08c45b236ee13135d1f6a92a"
+  },
+  "delivery_filename_update": {
+    "notebook": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_Wafer_MAP_FINAL.ipynb",
+    "old_sha256": "55b322310028f91309c48dfedadf0b653c7d5ad023d15ff36fbab082281d9dae",
+    "new_sha256": "7be126be8e5c5bb63a820559c556e9222d3bdf1434c99db74d4e02176ae4a2a9",
+    "scope": "Delivery filenames and matching cell-name validation only; geometry cells unchanged."
+  },
+  "desktop_delivery": {
+    "DUNES_FINAL_TRAP.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_TRAP.gds",
+      "sha256": "6466e44879436e92210b1b7fe645acfd05b5135d8d34bb1b68085564b41b1f6d",
+      "matches_audited_copy": true
+    },
+    "DUNES_FINAL_TRENCH.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_TRENCH.gds",
+      "sha256": "b773a52a97f2e6fb16209e32889d64f2128fe7d666aa3081fb31a9475834c7a9",
+      "matches_audited_copy": true
+    },
+    "DUNES_FINAL_GND.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_GND.gds",
+      "sha256": "55f238042c6b7f871ad49266bbcfb37e7f2c6b4a8d65588941352e5c96ce277e",
+      "matches_audited_copy": true
+    },
+    "DUNES_FINAL_VIA.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_VIA.gds",
+      "sha256": "9db82d081ced4a0ee9c2ceab9e83c818d2190aa93b02a77ba82973bfa5b03293",
+      "matches_audited_copy": true
+    },
+    "DUNES_FINAL_CLEAR.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_CLEAR.gds",
+      "sha256": "bd7e240499816f458d8caddf99e5553ce485f1f7334412ef3cb542ec09b83705",
+      "matches_audited_copy": true
+    },
+    "DUNES_FINAL_DICE.gds": {
+      "path": "/Users/yiyangzhi/Desktop/DUNES_FINAL_DICE.gds",
+      "sha256": "1abfc474a043807b1ad7d80f0640b414806314802702532864f2677ce1525a4b",
+      "matches_audited_copy": true
+    }
+  },
+  "superseded_by": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/submission_audit_2026-11-29_monitor_9_11/audit_report.json"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "layer": [
+    13,
+    0
+  ],
+  "four_input_openings_and_chip_borders": true,
+  "no_optical_apertures_or_vias": true,
+  "equals_layer12_minus_optical_in_open_and_closed": true,
+  "all_existing_layers_unchanged": true,
+  "rerun_verified": true
+}

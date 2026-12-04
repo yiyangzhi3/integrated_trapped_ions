@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "old_outward_margin_um": 1.0,
+  "new_outward_margin_um": 4.0,
+  "optical_opening_count": 8,
+  "die_numbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "layer10_outward_contour_width_um": 3.0,
+  "layer12_matches_layer11": true,
+  "all_vias_and_unrelated_geometry_preserved": true,
+  "exports": {
+    "device_source_alignment_open.gds": {
+      "only_optical_apertures_and_dependent_contours_changed": true,
+      "before_sha256": "ad0feb2847587c33c340021ebb898c61cf0653a3706505cea922aeb6714a5a04",
+      "after_sha256": "c0a0ca88cf6ac8dd0a4a5101f2a633addfdc252708c7ebf9fd5486323251bd6b"
+    },
+    "device_source_alignment_closed.gds": {
+      "only_optical_apertures_and_dependent_contours_changed": true,
+      "before_sha256": "225dd1ec03313d2fe1491be7bc6d04601cd1be055bd136e08a492c6cae9267a9",
+      "after_sha256": "bf65b28453e4925b4adb06e2c4a397d7668da8a9d3604b9dc1b76cdffbe2a7d8"
+    },
+    "Gen3_device_die_90_FINAL.gds": {
+      "only_optical_apertures_and_dependent_contours_changed": true,
+      "before_sha256": "ad0feb2847587c33c340021ebb898c61cf0653a3706505cea922aeb6714a5a04",
+      "after_sha256": "c0a0ca88cf6ac8dd0a4a5101f2a633addfdc252708c7ebf9fd5486323251bd6b"
+    }
+  }
+}

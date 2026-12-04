@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "center_dc_width_um": 102,
+  "rf_rail_width_parameter_um": 122,
+  "rf_upper_width_um": 102,
+  "central_dc_center_source_um": [
+    2541.435,
+    47.0
+  ],
+  "central_dc_bounds_source_um": [
+    0.0,
+    -4.0,
+    5082.87,
+    98.0
+  ],
+  "central_dc_center_export_um": [
+    7216.5650000000005,
+    2223.628
+  ],
+  "baseline_geometry_matches_old_export": true,
+  "bonding_pads_chip_frame_and_export_offset_unchanged": true,
+  "all_eight_optical_apertures_unchanged_relative_to_dc": true,
+  "via_count": 124,
+  "optical_registration": [
+    {
+      "die": 1,
+      "beam": "global",
+      "dc_center_um": [
+        416.565,
+        -2.372
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -1183.565,
+        -24.628,
+        -1151.565,
+        33.372
+      ]
+    },
+    {
+      "die": 1,
+      "beam": "individual",
+      "dc_center_um": [
+        416.565,
+        -2.372
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -482.671,
+        -46.0,
+        -350.459,
+        45.872
+      ]
+    },
+    {
+      "die": 2,
+      "beam": "global",
+      "dc_center_um": [
+        416.565,
+        -5949.862
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -1183.565,
+        -24.628,
+        -1151.565,
+        33.372
+      ]
+    },
+    {
+      "die": 2,
+      "beam": "individual",
+      "dc_center_um": [
+        416.565,
+        -5949.862
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -482.671,
+        -46.0,
+        -350.459,
+        45.872
+      ]
+    },
+    {
+      "die": 3,
+      "beam": "global",
+      "dc_center_um": [
+        12492.565,
+        -2.372
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -1183.565,
+        -24.628,
+        -1151.565,
+        33.372
+      ]
+    },
+    {
+      "die": 3,
+      "beam": "individual",
+      "dc_center_um": [
+        12492.565,
+        -2.372
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -482.671,
+        -46.0,
+        -350.459,
+        45.872
+      ]
+    },
+    {
+      "die": 4,
+      "beam": "global",
+      "dc_center_um": [
+        12492.565,
+        -5949.862
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -1183.565,
+        -24.628,
+        -1151.565,
+        33.372
+      ]
+    },
+    {
+      "die": 4,
+      "beam": "individual",
+      "dc_center_um": [
+        12492.565,
+        -5949.862
+      ],
+      "aperture_bounds_relative_to_dc_um": [
+        -482.671,
+        -46.0,
+        -350.459,
+        45.872
+      ]
+    }
+  ],
+  "original_trap_path": "/Users/yiyangzhi/Library/CloudStorage/GoogleDrive-yiyang_zhi3@berkeley.edu/My Drive/Ming Wu Integrated Photonics Group/GDS files/ITI_ChipScale/Barium_90um_FINAL/trap.gds",
+  "original_trap_sha256": "04581215a6467ce57aafad3fb38586b4edc74161e23f711049925a36fca521ad",
+  "gds_central_body_bounds_verified": true,
+  "gds_rf_rail_y_intervals_source_um": [
+    [
+      -131.0,
+      -9.0
+    ],
+    [
+      103.0,
+      205.0
+    ]
+  ],
+  "actual_dc_rf_gap_upper_um": 5.0,
+  "actual_dc_rf_gap_lower_um": 5.0
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "six_masks": true,
+  "current_original_source_sha256": "e4a5addd730f50c25141ecdf6a6983af815b3e19ff3beec52b164a9ac20b7d02",
+  "monitor_transferred_exclusively_between_11_and_9": true,
+  "crossing_streets_preserved": true,
+  "all_other_layers_and_alignment_unchanged_between_monitor_choices": true,
+  "vias_per_unit": 124
+}

@@ -9,16 +9,16 @@ import klayout.db as kdb
 
 from device_wafer_mask import _atomic_bytes, prepare_wafer_unit
 
-ALIGNMENT_LAYERS = ((8, 0), (9, 0), (10, 0), (11, 0), (12, 0))
+ALIGNMENT_LAYERS = ((8, 0), (9, 0), (10, 0), (11, 0), (12, 0), (13, 0))
 
 
 def make_alignment_variants(component, templates_by_die, source_via_region=None):
     """Match source8/0 openings on every participating layer, or close the entire pattern.
 
-    Source 8/0 and 10/0 represent material; source9/0,11/0 and12/0 are apertures.
-    OPEN subtracts from 8/0 and 10/0 and adds to9/0,11/0 and12/0. After wafer
+    Source 8/0 and 10/0 represent material; 9/0, 11/0, 12/0 and 13/0 are apertures.
+    OPEN subtracts from 8/0 and 10/0 and adds to 9/0, 11/0, 12/0 and 13/0. After wafer
     inversion of 8/0 and 10/0, all participating aperture masks have identical patterns.
-    CLOSED fills 8/0 and 10/0 and removes9/0,11/0 and12/0 in the same pattern.
+    CLOSED fills 8/0 and 10/0 and removes 9/0, 11/0, 12/0 and 13/0 in the same pattern.
     No geometry outside the recorded alignment templates is changed.
     """
     source = {}
@@ -138,19 +138,30 @@ def export_prepared_alignment_variants(variants, pattern_source, source_report,
             if not (actual ^ expected).is_empty():
                 raise ValueError(f"Prepared {mode} alignment does not match 8/0 on {layer}.")
         report["alignment_mode"] = mode
-        metadata_keys = ("metal_geometry", "electrode_gap_mask9", "electrode_gap_mask12", "optical_mask12",
-                         "layer8_openings", "layer10_optical_outline", "layer11_chip_borders")
+        metadata_keys = ("metal_geometry", "electrode_gap_mask9", "electrode_gap_mask12", "optical_mask12", "border_input_mask13",
+                         "layer8_openings", "layer10_optical_outline", "layer11_chip_borders", "monitor_square")
         report["alignment"] = {key: value for key, value in source_report.items()
                                if key not in ("pattern_vertices_dbu", *metadata_keys)}
         for key in metadata_keys:
             if key in source_report:
                 report[key] = source_report[key]
+        if "monitor_square" in report:
+            report["monitor_square"] = dict(report["monitor_square"])
+            square = kdb.Region(kdb.DBox(*report["monitor_square"]["source_bounds_um"]).to_itype(layout.dbu))
+            square = square.transformed(transform)
+            report["monitor_square"]["unit_vertices_dbu"] = [
+                [[point.x, point.y] for point in polygon.each_point_hull()]
+                for polygon in square.each()
+            ]
         if "optical_mask12" in report:
             report["chip_borders_included"]["12/0"] = bool(
                 report["optical_mask12"].get("includes_chip_borders", False))
         if "layer11_chip_borders" in report:
             report["chip_borders_included"]["11/0"] = bool(
                 report["layer11_chip_borders"].get("includes_chip_borders", False))
+        if "border_input_mask13" in report:
+            report["chip_borders_included"]["13/0"] = bool(
+                report["border_input_mask13"].get("includes_chip_borders", False))
         report["alignment"]["pattern_vertices_unit_dbu"] = [
             [[point.x, point.y] for point in polygon.each_point_hull()]
             for polygon in pattern.each()

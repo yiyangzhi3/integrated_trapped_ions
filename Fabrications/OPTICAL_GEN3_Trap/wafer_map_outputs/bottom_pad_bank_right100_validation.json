@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "bottom_pad_bank_shift_um": [
+    100.0,
+    0.0
+  ],
+  "old_bottom_pad_bounds_source_um": [
+    2176.87,
+    -2081.5480000000002,
+    5816.87,
+    -1515.548
+  ],
+  "new_bottom_pad_bounds_source_um": [
+    2276.87,
+    -2081.5480000000002,
+    5916.87,
+    -1515.548
+  ],
+  "right_ground_web_um": 403.0,
+  "bottom_ground_web_um": 503.0,
+  "central_dc_center_source_um": [
+    2541.435,
+    47.0
+  ],
+  "central_dc_rf_and_upper_pads_unchanged": true,
+  "all_optical_apertures_and_layer10_strips_unchanged": true,
+  "lower_vias_moved_right100_count": 36,
+  "all_other_vias_unchanged": true,
+  "total_validated_vias": 124,
+  "vias_per_die": [
+    31,
+    31,
+    31,
+    31
+  ],
+  "original_trap_path": "/Users/yiyangzhi/Library/CloudStorage/GoogleDrive-yiyang_zhi3@berkeley.edu/My Drive/Ming Wu Integrated Photonics Group/GDS files/ITI_ChipScale/Barium_90um_FINAL/trap.gds",
+  "original_trap_sha256": "e7fd3aa0720f36c79793a5275e23d9ec639d0607e27ee4f0b62a5a21d3e13dba"
+}

@@ -83,5 +83,22 @@
     ],
     "polygon_count": 13,
     "orientation": "upright in final wafer coordinates"
+  },
+  {
+    "text": "WAFER FLAT HERE",
+    "layer": 13,
+    "datatype": 0,
+    "height_um": 2000.0,
+    "edge_offset_um": 2000.0,
+    "center_x_um": 0.0,
+    "flat_y_um": -70568.24710873865,
+    "bounds_um": [
+      -8312.5,
+      -68568.247,
+      8312.5,
+      -67193.247
+    ],
+    "polygon_count": 13,
+    "orientation": "upright in final wafer coordinates"
   }
 ]

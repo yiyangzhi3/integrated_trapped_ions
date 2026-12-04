@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "square_counts": {
+    "9/0": 17,
+    "11/0": 16,
+    "13/0": 0
+  },
+  "squares_exclusive_and_crossing_streets_preserved": true,
+  "unchanged_layers": [
+    [
+      8,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      12,
+      0
+    ]
+  ],
+  "only_changes_on9_and13_are_the_requested_square_transfer": true,
+  "all_alignment_choices_verified": true,
+  "layer13_alignment_open_units": [
+    [
+      -2,
+      -1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "layer11_and_all4092_vias_exactly_unchanged": true,
+  "no_width_or_spacing_below5um_on_modified_masks9_and13": true,
+  "files": {
+    "DUNES_FINAL_TRAP.gds": {
+      "layer": [
+        8,
+        0
+      ],
+      "source_filename": "wafer_mask_8_0.gds",
+      "sha256": "4a2934e37c57ed1447361e033cd2f048cc6b2bf758c1306c045900d2f889a379",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    },
+    "DUNES_FINAL_TRENCH.gds": {
+      "layer": [
+        9,
+        0
+      ],
+      "source_filename": "wafer_mask_9_0.gds",
+      "sha256": "7e890a29b540c1dc6a78635657a0ac708699befa753519e469ce9e7aaa098d8d",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    },
+    "DUNES_FINAL_GND.gds": {
+      "layer": [
+        10,
+        0
+      ],
+      "source_filename": "wafer_mask_10_0.gds",
+      "sha256": "c5774d9dc1dbab064c3bfffe7300c23a59da8cc78a5876622c648e0dc1e01b4c",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    },
+    "DUNES_FINAL_VIA.gds": {
+      "layer": [
+        11,
+        0
+      ],
+      "source_filename": "wafer_mask_11_0.gds",
+      "sha256": "a632faaa132efd6fa5253912dd8c29f4cae960d64fc767d8f484e75fd9c21b48",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    },
+    "DUNES_FINAL_CLEAR.gds": {
+      "layer": [
+        12,
+        0
+      ],
+      "source_filename": "wafer_mask_12_0.gds",
+      "sha256": "c4f1106140a1fe87b82446798d460dcc198e7369970d0c6f7bcfa0d74a157719",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    },
+    "DUNES_FINAL_DICE.gds": {
+      "layer": [
+        13,
+        0
+      ],
+      "source_filename": "wafer_mask_13_0.gds",
+      "sha256": "82b9eb2cf3d07c62bdba7d79450cb3763efdb853531ce8e5b1b96c48ec140b69",
+      "single_flat_cell": true,
+      "matches_combined_wafer": true
+    }
+  }
+}

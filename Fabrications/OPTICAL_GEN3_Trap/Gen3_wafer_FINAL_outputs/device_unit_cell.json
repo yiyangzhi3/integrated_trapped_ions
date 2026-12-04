@@ -58,78 +58,31 @@
     "8/0": true,
     "10/0": false,
     "12/0": true,
-    "11/0": true
+    "11/0": true,
+    "13/0": true
   },
   "layer10_outline_band": {
-    "enabled": false,
+    "enabled": true,
+    "outward_width_um": 2.0,
+    "inward_width_um": 2.0,
+    "total_width_um": 4.0,
+    "scope": "complete global-beam contours on all four dies; individual-beam contours on selected dies",
+    "opening_count": 8,
+    "global_opening_count": 4,
+    "source_is_opening": true,
+    "individual_enabled": true,
+    "individual_die_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "individual_opening_count": 4,
     "source_layer": [
       11,
       0
     ],
-    "scope": "five marked edges of global and individual optical openings, both rows",
-    "half_width_um": 0.0,
-    "total_width_um": 0.0,
-    "source_polarity": "opening",
-    "global_edge_lengths_um": [
-      [
-        10.0,
-        12.0,
-        52.0,
-        12.0,
-        10.0
-      ],
-      [
-        10.0,
-        12.0,
-        52.0,
-        12.0,
-        10.0
-      ],
-      [
-        10.0,
-        12.0,
-        52.0,
-        12.0,
-        10.0
-      ],
-      [
-        10.0,
-        12.0,
-        52.0,
-        12.0,
-        10.0
-      ]
-    ],
-    "individual_edge_lengths_um": {
-      "1": [
-        10.0,
-        42.5,
-        126.212,
-        42.5,
-        10.0
-      ],
-      "2": [
-        10.0,
-        72.5,
-        126.212,
-        72.5,
-        10.0
-      ],
-      "3": [
-        10.0,
-        42.5,
-        126.212,
-        42.5,
-        10.0
-      ],
-      "4": [
-        10.0,
-        72.5,
-        126.212,
-        72.5,
-        10.0
-      ]
-    }
+    "source_polarity": "opening"
   },
   "inverted_layers": [
     [
@@ -155,28 +108,33 @@
       "inverted": false
     },
     "8/0": {
-      "source_um2": 274419876.15999997,
-      "output_um2": 16482837.62,
+      "source_um2": 274389356.15999997,
+      "output_um2": 16513357.62,
       "inverted": true
     },
     "9/0": {
-      "source_um2": 5698284.8,
-      "output_um2": 5698284.8,
+      "source_um2": 5728804.8,
+      "output_um2": 5728804.8,
       "inverted": false
     },
     "10/0": {
-      "source_um2": 244891890.67999998,
-      "output_um2": 35226270.28,
+      "source_um2": 244518008.99199998,
+      "output_um2": 35600151.967999995,
       "inverted": true
     },
     "11/0": {
-      "source_um2": 15125867.15992,
-      "output_um2": 15125867.15992,
+      "source_um2": 15133117.175919998,
+      "output_um2": 15133117.175919998,
       "inverted": false
     },
     "12/0": {
-      "source_um2": 12084803.367456,
-      "output_um2": 12084803.367456,
+      "source_um2": 12092053.383456,
+      "output_um2": 12092053.383456,
+      "inverted": false
+    },
+    "13/0": {
+      "source_um2": 12039432.82,
+      "output_um2": 12039432.82,
       "inverted": false
     },
     "300/0": {
@@ -195,7 +153,7 @@
       "inverted": false
     }
   },
-  "gds_sha256": "089fb12b31f26ef691b37a6dace2196119c22087b8e53d0c48ef7459de9df055",
+  "gds_sha256": "f8afefd114a12f250066ac52826d8ab511c372e0f86a246c39d4634cbce0f348",
   "alignment_mode": "OPEN",
   "alignment": {
     "layers": [
@@ -218,6 +176,10 @@
       [
         12,
         0
+      ],
+      [
+        13,
+        0
       ]
     ],
     "scope": "entire existing 8/0 alignment pattern: windows, squares and crosses",
@@ -229,6 +191,12 @@
       "2": 6,
       "3": 8,
       "4": 6
+    },
+    "optical_apertures11": {
+      "margin_reference": "original support/optical source-union border",
+      "global_outward_margin_um": 4.0,
+      "individual_outward_margin_um": 4.0,
+      "opening_count": 8
     },
     "pattern_vertices_unit_dbu": [
       [
@@ -1378,15 +1346,24 @@
     ]
   },
   "metal_geometry": {
+    "source_notebook": "Gen3_90_WAFER.ipynb",
     "electrode_gap_um": 5.0,
     "registration_reference_gap_um": 8.0,
     "central_dc_bounds_source_um": [
       0.0,
-      0.0,
+      -4.0,
       5082.87,
-      94.0
+      98.0
     ],
-    "central_dc_width_um": 94.0,
+    "central_dc_width_um": 102.0,
+    "central_dc_center_source_um": [
+      2541.435,
+      47.0
+    ],
+    "central_dc_center_export_um": [
+      7216.5650000000005,
+      2223.628
+    ],
     "central_dc_length_um": 5082.87,
     "segmented_dc_widths_um": [
       112.0,
@@ -1394,8 +1371,8 @@
     ],
     "segmented_dc_height_um": 134.0,
     "rf_rail_widths_um": {
-      "upper": 94.0,
-      "lower": 113.0,
+      "upper": 102.0,
+      "lower": 122.0,
       "return": 234.0
     },
     "export_offset_um": [
@@ -1408,12 +1385,20 @@
       11000.0,
       5434.57
     ],
-    "bonding_pad_positions_fixed": true,
-    "actual_pad_border_ground_web_um": 503.0,
+    "bonding_pad_positions_fixed": false,
+    "upper_and_rf_pad_positions_fixed": true,
+    "bottom_pad_left_offset_um": 6952.0,
+    "bottom_pad_shift_from_original_um": [
+      100.0,
+      0.0
+    ],
+    "actual_pad_border_ground_web_um": 403.0,
+    "actual_bottom_pad_ground_web_um": 503.0,
+    "actual_right_pad_ground_web_um": 403.0,
     "actual_pad_row_ground_web_um": 56.0,
     "actual_route_ground_web_um": 56.0,
-    "optical_registration_note": "Central DC and optical outlines fixed; original 5.128/5 um margins retained.",
-    "gds_sha256": "04581215a6467ce57aafad3fb38586b4edc74161e23f711049925a36fca521ad"
+    "optical_registration_note": "Central DC center, chip frame and export offset fixed; width edits preserve downstream optical registration.",
+    "gds_sha256": "ba26e85be7b7f5e1d0943210faaaa8dee3cd8e70d0f6796e1cb3bf6dbf7c36f4"
   },
   "electrode_gap_mask9": {
     "layer": [
@@ -1435,7 +1420,7 @@
         ],
         "excluded_dc_rf_area_um2": 0.0,
         "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
-        "other_gaps_retained_between_crosses_um2": 44710.0
+        "other_gaps_retained_between_crosses_um2": 42930.0
       },
       "2": {
         "cross_x_um": [
@@ -1444,7 +1429,7 @@
         ],
         "excluded_dc_rf_area_um2": 0.0,
         "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
-        "other_gaps_retained_between_crosses_um2": 44710.0
+        "other_gaps_retained_between_crosses_um2": 42930.0
       },
       "3": {
         "cross_x_um": [
@@ -1453,7 +1438,7 @@
         ],
         "excluded_dc_rf_area_um2": 0.0,
         "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
-        "other_gaps_retained_between_crosses_um2": 44710.0
+        "other_gaps_retained_between_crosses_um2": 42930.0
       },
       "4": {
         "cross_x_um": [
@@ -1462,10 +1447,10 @@
         ],
         "excluded_dc_rf_area_um2": 0.0,
         "filled_segmented_dc_rf_area_between_crosses_um2": 2000.0,
-        "other_gaps_retained_between_crosses_um2": 44710.0
+        "other_gaps_retained_between_crosses_um2": 42930.0
       }
     },
-    "source_area_um2": 4705804.8
+    "source_area_um2": 4736324.8
   },
   "optical_mask12": {
     "layer": [
@@ -1493,19 +1478,92 @@
     ],
     "chip_border_area_um2": 10784552.82,
     "alignment": "common 8/0 template; controlled by final OPEN/CLOSED selection",
-    "source_area_um2_before_alignment": 11092323.367456
+    "source_area_um2_before_alignment": 11099573.383456
+  },
+  "border_input_mask13": {
+    "layer": [
+      13,
+      0
+    ],
+    "mask_kind": "chip borders and waveguide-input openings only",
+    "source_layer": [
+      12,
+      0
+    ],
+    "polarity": "positive apertures; no wafer inversion",
+    "includes_chip_borders": true,
+    "includes_input_openings": true,
+    "input_opening_count": 4,
+    "input_extension_um": 20.0,
+    "includes_optical_openings": false,
+    "includes_circular_vias": false,
+    "includes_electrode_gap_strips": false,
+    "includes_monitor_square": false,
+    "nominal_wafer_unit_um": [
+      11994.9,
+      24252.2
+    ],
+    "alignment": "common 8/0 template; controlled by final OPEN/CLOSED selection",
+    "source_area_um2_before_alignment": 11046952.82
   },
   "layer8_openings": {
     "optical_enabled": false,
     "input_enabled": false
   },
   "layer10_optical_outline": {
-    "enabled": false,
-    "half_width_um": 0.0
+    "enabled": true,
+    "outward_width_um": 2.0,
+    "inward_width_um": 2.0,
+    "total_width_um": 4.0,
+    "scope": "complete global-beam contours on all four dies; individual-beam contours on selected dies",
+    "opening_count": 8,
+    "global_opening_count": 4,
+    "source_is_opening": true,
+    "individual_enabled": true,
+    "individual_die_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "individual_opening_count": 4
   },
   "layer11_chip_borders": {
     "includes_chip_borders": true,
     "scope": "full nominal unit frame minus four die interiors; same as8/0 and12/0",
     "source_area_um2": 10784552.82
+  },
+  "monitor_square": {
+    "source_bounds_um": [
+      4245.0,
+      -3077.491,
+      5245.0,
+      -2077.491
+    ],
+    "exposure_layer": [
+      11,
+      0
+    ],
+    "scope": "one 1000 um square per four-die wafer unit; selected independently of alignment",
+    "unit_vertices_dbu": [
+      [
+        [
+          -611429,
+          -995000
+        ],
+        [
+          -611429,
+          5000
+        ],
+        [
+          388571,
+          5000
+        ],
+        [
+          388571,
+          -995000
+        ]
+      ]
+    ]
   }
 }

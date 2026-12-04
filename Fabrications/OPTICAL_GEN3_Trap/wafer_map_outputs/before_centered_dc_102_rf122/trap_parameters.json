@@ -1,0 +1,38 @@
+{
+  "electrode_gap_um": 5.0,
+  "registration_reference_gap_um": 8.0,
+  "central_dc_bounds_source_um": [
+    0.0,
+    0.0,
+    5082.87,
+    94.0
+  ],
+  "central_dc_width_um": 94.0,
+  "central_dc_length_um": 5082.87,
+  "segmented_dc_widths_um": [
+    112.0,
+    212.0
+  ],
+  "segmented_dc_height_um": 134.0,
+  "rf_rail_widths_um": {
+    "upper": 94.0,
+    "lower": 113.0,
+    "return": 234.0
+  },
+  "export_offset_um": [
+    4675.13,
+    2176.628
+  ],
+  "chip_bounds_export_um": [
+    0.0,
+    -412.9200000000001,
+    11000.0,
+    5434.57
+  ],
+  "bonding_pad_positions_fixed": true,
+  "actual_pad_border_ground_web_um": 503.0,
+  "actual_pad_row_ground_web_um": 56.0,
+  "actual_route_ground_web_um": 56.0,
+  "optical_registration_note": "Central DC and optical outlines fixed; original 5.128/5 um margins retained.",
+  "gds_sha256": "04581215a6467ce57aafad3fb38586b4edc74161e23f711049925a36fca521ad"
+}

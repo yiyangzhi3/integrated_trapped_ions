@@ -225,8 +225,9 @@ def export_alignment_wafer_versions(layout, variant_cells, output_dir):
     paths = {}
     try:
         for mode in ("OPEN", "CLOSED"):
-            for reference in layout.references.values():
-                reference.cell = variant_cells[mode]
+            for key, reference in layout.references.items():
+                selection = variant_cells[mode]
+                reference.cell = selection[key] if isinstance(selection, dict) else selection
             paths[mode] = export_mask_array(
                 layout, output_dir, stem=f"wafer_mask_alignment_{mode.lower()}")
     finally:
@@ -236,8 +237,9 @@ def export_alignment_wafer_versions(layout, variant_cells, output_dir):
 
 
 def attach_layer_alignment_variants(layout, paths, open_units_by_layer,
-                                    rotation_deg=0, allowed_overhang_um=0.04):
-    """Independently select alignment on8/0, optional9/0,10/0,11/0 and12/0.
+                                    rotation_deg=0, allowed_overhang_um=0.04,
+                                    monitor9_paths=None, monitor9_units=()):
+    """Independently select alignment, optionally moving selected unit squares to 9/0.
 
     The prepared CLOSED device is shared by all variants. Selected layers add
     only the registered alignment aperture template, also shared by reference.
@@ -246,8 +248,15 @@ def attach_layer_alignment_variants(layout, paths, open_units_by_layer,
     layers = tuple(sorted(open_units_by_layer))
     if (set(paths) != {"OPEN", "CLOSED"}
             or not required_layers.issubset(layers)
-            or not set(layers).issubset(required_layers | {(9, 0)})):
-        raise ValueError("Provide OPEN/CLOSED paths and selections for8/0,10/0,11/0,12/0, optionally9/0.")
+            or not set(layers).issubset(required_layers | {(9, 0), (13, 0)})):
+        raise ValueError("Provide OPEN/CLOSED paths and selections for 8/0,10/0,11/0,12/0, optionally 9/0 and 13/0.")
+    monitor9_units = set(monitor9_units)
+    if monitor9_units - set(layout.references):
+        raise ValueError("Unknown wafer locations in the 9/0 monitor-square selection.")
+    if monitor9_units and monitor9_paths is None:
+        raise ValueError("Selected 9/0 monitor units require their prepared variants.")
+    if monitor9_paths is not None and (set(monitor9_paths) != {"OPEN", "CLOSED"} or (9, 0) not in layers):
+        raise ValueError("Provide both 9/0-monitor alignment variants and include layer 9/0.")
     selected = {layer: set(open_units_by_layer[layer]) for layer in layers}
     for layer, locations in selected.items():
         unknown = locations - set(layout.references)
@@ -273,6 +282,18 @@ def attach_layer_alignment_variants(layout, paths, open_units_by_layer,
     if bounds is None or np.any(np.asarray(bounds)[0] < -half_size - 1e-6) or np.any(
             np.asarray(bounds)[1] > half_size + 1e-6):
         raise ValueError("The registered unit exceeds its nominal footprint.")
+    monitor9_closed = None
+    if monitor9_paths is not None:
+        monitor_library = gdstk.read_gds(str(monitor9_paths["CLOSED"]), unit=1e-6)
+        if len(monitor_library.top_level()) != 1:
+            raise ValueError("The 9/0-monitor CLOSED unit must have one top cell.")
+        monitor9_closed = monitor_library.top_level()[0]
+        for index, cell in enumerate(monitor_library.cells):
+            cell.name = f"SRC_MONITOR9_CLOSED_{index:04d}"
+        bounds = gdstk.Reference(monitor9_closed, rotation=angle).bounding_box()
+        if bounds is None or np.any(np.asarray(bounds)[0] < -half_size - 1e-6) or np.any(
+                np.asarray(bounds)[1] > half_size + 1e-6):
+            raise ValueError("The 9/0-monitor unit exceeds its nominal footprint.")
     aperture_cells = {}
     for layer in layers:
         cell = gdstk.Cell(f"ALIGNMENT_L{layer[0]}_OPEN")
@@ -284,19 +305,22 @@ def attach_layer_alignment_variants(layout, paths, open_units_by_layer,
     # Include uniform variants for the optional all-OPEN/all-CLOSED exports.
     variants = {}
     for code in sorted(set(codes.values()) | {"O" * len(layers), "C" * len(layers)}):
-        cell = gdstk.Cell(f"UNIT_ALIGNMENT_{code}")
-        cell.add(gdstk.Reference(closed, rotation=angle))
-        for state, layer in zip(code, layers):
-            if state == "O":
-                cell.add(gdstk.Reference(aperture_cells[layer], rotation=angle))
-        variants[code] = cell
+        for suffix, base in [("", closed)] + ([("_M9", monitor9_closed)] if monitor9_closed is not None else []):
+            cell = gdstk.Cell(f"UNIT_ALIGNMENT_{code}{suffix}")
+            cell.add(gdstk.Reference(base, rotation=angle))
+            for state, layer in zip(code, layers):
+                if state == "O":
+                    cell.add(gdstk.Reference(aperture_cells[layer], rotation=angle))
+            variants[code + suffix] = cell
     for key, reference in layout.references.items():
-        reference.cell = variants[codes[key]]
+        reference.cell = variants[codes[key] + ("_M9" if key in monitor9_units else "")]
     for position in layout.positions:
         key = (position["column"], position["row"])
         position.pop("alignment", None)
         for layer in layers:
             position[f"alignment_{layer[0]}_{layer[1]}"] = "OPEN" if key in selected[layer] else "CLOSED"
+        if monitor9_closed is not None:
+            position["monitor_square_layer"] = "9/0" if key in monitor9_units else "11/0"
     layout.unit_cell = variants["C" * len(layers)]
     return variants
 

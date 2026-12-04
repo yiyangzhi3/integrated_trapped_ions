@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "outward_width_um": 3.0,
+  "inward_width_um": 0.0,
+  "scope": "four global-beam optical contours",
+  "contour_count": 4,
+  "band_area_um2": 2016.0,
+  "all_other_layers_unchanged": true,
+  "all_vias_preserved": true,
+  "exports": {
+    "device_source_alignment_open.gds": {
+      "only_layer10_changed": true,
+      "symmetric_difference_equals_exact_outward_band": true,
+      "sha256": "eaf766fc8efe51765f43adc357653d259b5e23aee827650062837a1876914efd"
+    },
+    "device_source_alignment_closed.gds": {
+      "only_layer10_changed": true,
+      "symmetric_difference_equals_exact_outward_band": true,
+      "sha256": "03fd87c70fded952fec88d882e2a2c0444e56cd2dcb4e9436eeebb47c270e8b1"
+    },
+    "Gen3_device_die_90_FINAL.gds": {
+      "only_layer10_changed": true,
+      "symmetric_difference_equals_exact_outward_band": true,
+      "sha256": "eaf766fc8efe51765f43adc357653d259b5e23aee827650062837a1876914efd"
+    }
+  },
+  "width_edits_and_reruns_verified": true
+}

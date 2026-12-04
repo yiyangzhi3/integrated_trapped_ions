@@ -1,0 +1,46 @@
+{
+  "electrode_gap_um": 5.0,
+  "registration_reference_gap_um": 8.0,
+  "central_dc_bounds_source_um": [
+    0.0,
+    -4.0,
+    5082.87,
+    98.0
+  ],
+  "central_dc_width_um": 102.0,
+  "central_dc_center_source_um": [
+    2541.435,
+    47.0
+  ],
+  "central_dc_center_export_um": [
+    7216.5650000000005,
+    2223.628
+  ],
+  "central_dc_length_um": 5082.87,
+  "segmented_dc_widths_um": [
+    112.0,
+    212.0
+  ],
+  "segmented_dc_height_um": 134.0,
+  "rf_rail_widths_um": {
+    "upper": 102.0,
+    "lower": 122.0,
+    "return": 234.0
+  },
+  "export_offset_um": [
+    4675.13,
+    2176.628
+  ],
+  "chip_bounds_export_um": [
+    0.0,
+    -412.9200000000001,
+    11000.0,
+    5434.57
+  ],
+  "bonding_pad_positions_fixed": true,
+  "actual_pad_border_ground_web_um": 503.0,
+  "actual_pad_row_ground_web_um": 56.0,
+  "actual_route_ground_web_um": 56.0,
+  "optical_registration_note": "Central DC center, chip frame and export offset fixed; width edits preserve downstream optical registration.",
+  "gds_sha256": "e7fd3aa0720f36c79793a5275e23d9ec639d0607e27ee4f0b62a5a21d3e13dba"
+}

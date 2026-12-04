@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "inward_width_um": 2.0,
+  "outward_width_um": 2.0,
+  "total_width_um": 4.0,
+  "optical_strip_count": 8,
+  "layer11_margin_preserved_um": 4.0,
+  "all_other_layers_unchanged": true,
+  "all_vias_preserved": true,
+  "exports": {
+    "device_source_alignment_open.gds": {
+      "only_optical_strips_on_layer10_changed": true,
+      "before_sha256": "2dd853ec4027577a98ef629ae13bd8d916f170ee990b8823d8de4141f9ba7214",
+      "after_sha256": "de6cf88131f1294cd401ddd4b60d8fbccd1bf2ba03ee6d9821f898fb55b313fe"
+    },
+    "device_source_alignment_closed.gds": {
+      "only_optical_strips_on_layer10_changed": true,
+      "before_sha256": "36c9fb9ed9b7db2259d827b7c26007f9a0b148829ba29fbfff9c6ff06565281f",
+      "after_sha256": "a68c4ed6a9631108a4b579de8ee881730532109bc49916319a8e39cd46dede21"
+    },
+    "Gen3_device_die_90_FINAL.gds": {
+      "only_optical_strips_on_layer10_changed": true,
+      "before_sha256": "2dd853ec4027577a98ef629ae13bd8d916f170ee990b8823d8de4141f9ba7214",
+      "after_sha256": "de6cf88131f1294cd401ddd4b60d8fbccd1bf2ba03ee6d9821f898fb55b313fe"
+    }
+  },
+  "width_changes_and_reruns_verified": true
+}

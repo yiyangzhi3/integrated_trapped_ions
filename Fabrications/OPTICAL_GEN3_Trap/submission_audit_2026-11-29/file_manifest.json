@@ -1,0 +1,56 @@
+{
+  "DUNES_FINAL_TRAP.gds": {
+    "layer": [
+      8,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_8_0.gds",
+    "sha256": "6466e44879436e92210b1b7fe645acfd05b5135d8d34bb1b68085564b41b1f6d",
+    "bytes": 1406878
+  },
+  "DUNES_FINAL_TRENCH.gds": {
+    "layer": [
+      9,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_9_0.gds",
+    "sha256": "b773a52a97f2e6fb16209e32889d64f2128fe7d666aa3081fb31a9475834c7a9",
+    "bytes": 713630
+  },
+  "DUNES_FINAL_GND.gds": {
+    "layer": [
+      10,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_10_0.gds",
+    "sha256": "55f238042c6b7f871ad49266bbcfb37e7f2c6b4a8d65588941352e5c96ce277e",
+    "bytes": 84254
+  },
+  "DUNES_FINAL_VIA.gds": {
+    "layer": [
+      11,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_11_0.gds",
+    "sha256": "9db82d081ced4a0ee9c2ceab9e83c818d2190aa93b02a77ba82973bfa5b03293",
+    "bytes": 4890622
+  },
+  "DUNES_FINAL_CLEAR.gds": {
+    "layer": [
+      12,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_12_0.gds",
+    "sha256": "bd7e240499816f458d8caddf99e5553ce485f1f7334412ef3cb542ec09b83705",
+    "bytes": 45184
+  },
+  "DUNES_FINAL_DICE.gds": {
+    "layer": [
+      13,
+      0
+    ],
+    "source": "/Users/yiyangzhi/GIT/integrated_trapped_ions/Fabrications/OPTICAL_GEN3_Trap/Gen3_wafer_FINAL_outputs/wafer_mask_13_0.gds",
+    "sha256": "1abfc474a043807b1ad7d80f0640b414806314802702532864f2677ce1525a4b",
+    "bytes": 20390
+  }
+}
